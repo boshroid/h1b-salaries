@@ -1,0 +1,2120 @@
+job_title,filings,employers,median_offer_usd,lower_quarter_usd,upper_quarter_usd
+Software engineer,43693,6347,151000,120000,190000
+Software developer,17678,3940,113000,103000,130000
+Software development engineer,14018,337,167000,143000,189000
+Data engineer,8073,2632,126000,105000,154000
+Data scientist,6219,2104,137000,109000,172000
+Assistant professor,4995,410,112000,92000,145000
+Software engineering,4033,36,177000,160000,197000
+Engineer,3710,1006,139000,110000,170000
+Associate,3513,557,150000,115000,192000
+Computer programmer,3344,738,94000,78000,106000
+Business analyst,3064,1308,102000,90000,116000
+Data analyst,3038,1488,97000,85000,114000
+Product manager,2957,958,167000,139000,207000
+Research scientist,2756,417,166000,85000,209000
+Project manager,2569,1326,118000,98000,137000
+Consultant,2191,355,132000,110000,161000
+Architect,2165,305,108000,91000,139000
+Manager,2136,153,177000,150000,202000
+Java developer,2132,812,106000,91000,115000
+Technology consultant,2042,23,93000,86000,95000
+Developer,1884,336,103000,84000,131000
+Machine learning engineer,1858,544,185000,150000,225000
+Physical therapist,1742,345,84000,77000,94000
+Scientist,1673,421,103000,79000,135000
+Programmer analyst,1657,489,100000,86000,115000
+DevOps engineer,1638,954,115000,103000,138000
+Technical program manager,1581,336,174000,149000,201000
+Systems engineer,1575,678,119000,95000,143000
+Mechanical engineer,1552,761,101000,88000,128000
+Accountant,1519,1000,77000,66000,94000
+Technical lead,1508,207,113000,95000,131000
+Financial analyst,1503,639,102000,88000,129000
+Research associate,1478,383,75000,67000,87000
+Analyst,1459,382,102000,88000,121000
+Project engineer,1440,821,99000,85000,116000
+Applied scientist,1430,63,185000,168000,205000
+Program manager,1402,349,136000,111000,159000
+Process engineer,1339,357,119000,98000,133000
+Network engineer,1276,599,104000,87000,130000
+Member of technical staff,1262,243,210000,180000,250000
+Database administrator,1260,686,101000,89000,124000
+Quality engineer,1248,614,107000,91000,125000
+IT project manager,1239,490,109000,93000,130000
+Electrical engineer,1214,518,117000,92000,146000
+Computer systems analyst,1176,418,100000,92000,115000
+Occupational therapist,1151,73,72000,70000,75000
+Systems analyst,1138,325,106000,96000,122000
+Solutions architect,1130,311,162000,140000,188000
+Vice president,1115,156,182000,160000,210000
+Application developer,1107,407,120000,109000,136000
+Business intelligence analyst,1103,597,103000,89000,121000
+Business systems analyst,1082,454,115000,99000,135000
+Manufacturing engineer,1039,381,109000,92000,135000
+Solution architect,995,372,146000,125000,164000
+Full stack engineer,974,214,127000,113000,142000
+Physician,955,286,290000,240000,370000
+"Manager, software engineering",913,264,185000,162000,223000
+Medical technologist,849,256,64000,61000,74000
+Full stack developer,805,461,113000,101000,129000
+Hospitalist,796,218,291000,260000,322000
+Security engineer,794,242,169000,143000,190000
+Site reliability engineer,782,369,136000,115000,166000
+Application engineer,769,186,128000,108000,153000
+Director,763,139,190000,158000,238000
+Technical architect,759,184,133000,114000,160000
+AI engineer,755,430,138000,112000,188000
+Postdoctoral fellow,735,102,70000,63000,75000
+Product designer,728,369,155000,123000,195000
+QA engineer,717,384,106000,90000,127000
+Validation engineer,701,233,100000,92000,114000
+Test engineer,696,232,109000,91000,130000
+Dentist,685,345,195000,169000,223000
+Market research analyst,684,419,76000,64000,94000
+Teacher,682,202,57000,49000,66000
+Civil engineer,666,295,82000,70000,100000
+Software engineer/developer,656,22,117000,113000,131000
+Postdoctoral associate,655,42,70000,65000,75000
+Quality assurance engineer,653,234,124000,102000,149000
+Design engineer,652,286,100000,86000,126000
+Salesforce developer,648,410,115000,108000,135000
+Business intelligence engineer,634,81,130000,115000,150000
+Cloud engineer,630,339,120000,105000,142000
+Engineering manager,627,300,201000,159000,254000
+Law clerk,589,224,89000,71000,225000
+Hospitalist physician,586,118,286000,250000,320000
+Postdoctoral research associate,580,61,65000,61000,73000
+Software development engineering,580,5,186000,164000,212000
+Designer,576,267,81000,73000,94000
+Research fellow,575,46,75000,72000,79000
+Industrial engineer,567,260,98000,88000,116000
+Postdoctoral scholar,561,40,73000,66000,80000
+.NET developer,552,310,110000,100000,120000
+Medical laboratory scientist,535,133,72000,67000,79000
+UX designer,534,151,141000,116000,169000
+Software development engineer in test,533,247,109000,91000,137000
+Technical project manager,524,316,120000,100000,141000
+Management analyst,505,279,93000,79000,110000
+Software programmer,502,145,100000,89000,115000
+Operations research analyst,496,292,89000,71000,105000
+Software architect,494,247,141000,123000,166000
+Instructor,488,87,80000,72000,96000
+Associate attorney,485,232,176000,120000,235000
+Research engineer,480,157,180000,120000,230000
+Quantitative researcher,478,84,200000,150000,245000
+Product engineer,475,180,122000,101000,150000
+"Engineer, software",441,61,157000,137000,180000
+Mechanical design engineer,441,113,128000,94000,160000
+Software test engineer,441,210,109000,90000,129000
+Associate software engineer,440,61,136000,122000,148000
+Solution specialist,434,7,108000,94000,123000
+Marketing specialist,433,274,70000,62000,82000
+Technical consultant,420,119,128000,110000,150000
+Web developer,415,253,87000,76000,108000
+Architectural designer,410,256,76000,70000,89000
+Java full stack developer,392,251,105000,92000,114000
+QA analyst,388,213,92000,84000,107000
+Automation engineer,386,252,111000,92000,127000
+Vice president software engineering,384,11,185000,168000,207000
+QA automation engineer,380,241,95000,88000,112000
+Computer systems engineer,378,155,95000,86000,115000
+Elementary school teacher,378,111,59000,52000,67000
+Clinical assistant professor,367,59,182000,121000,275000
+"Director, software engineering",365,123,201000,165000,238000
+Application architect,361,88,140000,125000,157000
+Product management,354,11,188000,166000,210000
+Special education teacher,354,144,61000,54000,72000
+Lecturer,349,86,75000,62000,86000
+Software engineering manager,345,116,214000,159000,273000
+Postdoctoral research fellow,343,41,67000,63000,72000
+Software engineer machine learning,333,25,194000,174000,224000
+Software quality assurance engineer,332,149,105000,91000,126000
+Structural engineer,330,160,104000,87000,120000
+Quality assurance analyst,325,171,102000,91000,120000
+Technical support engineer,323,86,118000,104000,136000
+Database engineer,321,159,120000,95000,150000
+Product owner,320,226,114000,98000,133000
+Supply chain manager,318,70,118000,104000,143000
+SAP consultant,317,152,114000,102000,130000
+Controls engineer,311,194,106000,91000,125000
+Frontend engineer,304,65,172000,141000,194000
+Project delivery specialist,300,5,124000,106000,135000
+Research assistant professor,300,79,85000,75000,98000
+Production engineer,297,64,178000,128000,223000
+Data architect,295,214,139000,118000,162000
+Systems administrator,292,183,101000,87000,119000
+Associate research scientist,290,31,81000,77000,89000
+Software quality assurance analyst and tester,289,55,95000,87000,110000
+Application programmer,286,72,121000,99000,135000
+Scrum master,285,163,101000,93000,125000
+Tax,282,11,97000,87000,109000
+Associate software engineering,281,5,140000,120000,147000
+Associate professor,279,151,127000,98000,162000
+Embedded software engineer,278,116,123000,102000,155000
+Information security analyst,275,168,108000,98000,125000
+Assistant project manager,274,199,99000,85000,112000
+Biostatistician,272,114,103000,84000,132000
+IT consultant,270,77,110000,93000,126000
+Domain consultant,269,6,94000,89000,110000
+Project management specialist,268,173,95000,80000,110000
+"Manager, engineering",266,156,201000,174000,236000
+Technical specialist,265,50,120000,106000,140000
+Infrastructure engineer,264,128,130000,108000,156000
+Hardware engineer,261,94,157000,127000,183000
+Software quality engineer,260,137,112000,91000,141000
+Exercise physiologist,258,74,68000,60000,79000
+System engineer,257,144,108000,91000,134000
+Computer systems engineer/architect,250,23,96000,92000,112000
+Quantitative analyst,246,116,120000,102000,155000
+System administrator,245,83,94000,86000,108000
+Technical manager,244,80,126000,112000,150000
+Techno functional consultant,244,6,108000,98000,127000
+Attorney,243,92,224000,117000,310000
+Research analyst,242,106,107000,80000,178000
+Family medicine physician,240,150,252000,225000,289000
+Graphic designer,240,153,69000,56000,81000
+Business intelligence developer,239,175,113000,94000,128000
+"Manager, data science",239,71,169000,149000,197000
+Researcher,237,75,98000,68000,163000
+Technical product manager,237,163,141000,118000,165000
+Logistics analyst,235,147,75000,67000,93000
+Cost estimator,233,150,82000,71000,103000
+Internal medicine physician,233,134,250000,225000,285000
+Registered nurse,233,66,85000,72000,92000
+Solutions engineer,233,123,145000,122000,173000
+AI/ML engineer,227,126,132000,100000,161000
+Software QA engineer,227,119,118000,94000,150000
+Information security engineer,226,142,103000,92000,139000
+Speech language pathologist,226,61,89000,78000,100000
+Elementary bilingual teacher,225,13,79000,69000,79000
+Applications engineer,222,106,134000,111000,160000
+Associate scientist,221,96,94000,74000,111000
+Field engineer,221,100,83000,75000,93000
+Sw engineer,220,8,140000,124000,164000
+Software quality assurance analyst,219,107,96000,86000,111000
+Operations manager,217,160,100000,75000,132000
+Engagement manager,216,54,180000,150000,200000
+Product development engineer,216,75,115000,102000,150000
+ServiceNow developer,215,141,113000,104000,125000
+"Director, engineering",214,169,224000,187000,273000
+Platform engineer,213,139,147000,122000,179000
+User interface designer,212,10,78000,73000,92000
+Advanced software developer,211,5,135000,133000,139000
+Network and computer systems administrator,211,100,87000,82000,105000
+Robotics engineer,211,120,127000,104000,160000
+Forward deployed engineer,209,82,163000,145000,190000
+Regulatory affairs specialist,207,112,97000,81000,112000
+Data science,206,15,169000,153000,195000
+"Director, product management",205,126,230000,187000,272000
+Postdoctoral researcher,203,39,69000,63000,74000
+Research specialist,203,53,74000,64000,91000
+Associate director,202,101,161000,141000,190000
+"Manager, software development",202,53,229000,186000,259000
+Statistical programmer,202,63,129000,110000,148000
+Analyst testing,200,5,95000,85000,107000
+Full stack Java developer,200,120,113000,102000,122000
+Applications developer,199,82,132000,115000,164000
+Estimator,198,156,100000,82000,120000
+"Manager, data engineering",198,101,175000,153000,196000
+Software application developer,197,53,106000,95000,117000
+Supply chain analyst,197,150,82000,70000,96000
+ETL developer,194,149,113000,100000,122000
+Project lead,194,39,112000,93000,131000
+Clinical laboratory scientist,193,46,72000,59000,109000
+Physical design engineer,193,25,178000,157000,204000
+Associate dentist,192,112,200000,170000,230000
+Business manager,192,21,143000,140000,154000
+Marketing analyst,192,133,82000,66000,101000
+Nephrologist,192,106,280000,250000,325000
+Software development engineer test,192,6,181000,153000,189000
+Software engineer in test,189,67,122000,106000,139000
+System analyst,189,106,100000,90000,116000
+Veterinarian,189,79,180000,150000,220000
+Chief technology officer,187,147,200000,160000,250000
+Industrial designer,187,50,115000,90000,143000
+General dentist,183,108,200000,152000,229000
+Elementary teacher,181,68,61000,52000,65000
+Pediatrician,181,114,225000,190000,253000
+Python developer,181,111,110000,92000,123000
+Chemist,180,91,85000,69000,105000
+Assistant project scientist,176,8,85000,81000,89000
+Firmware engineer,176,94,149000,121000,180000
+Business data analyst,175,105,96000,83000,116000
+Primary care physician,174,63,239000,209000,260000
+Economist,173,37,165000,147000,190000
+Field service engineer,172,70,92000,81000,105000
+Java programmer,172,87,90000,80000,100000
+Specialist,172,29,113000,96000,164000
+Medical resident,171,40,70000,67000,74000
+Operations engineer,171,42,105000,95000,128000
+IT analyst,170,89,107000,91000,133000
+Pharmacist,169,98,138000,124000,151000
+Research assistant,169,56,57000,51000,65000
+Supplier quality engineer,169,98,111000,98000,124000
+Analytics engineer,168,105,159000,122000,185000
+Interior designer,168,110,70000,63000,84000
+Public school teacher,168,25,56000,52000,63000
+Resident,168,29,83000,75000,89000
+Sales engineer,168,114,126000,105000,155000
+Technical analyst,168,68,118000,97000,131000
+Physician in a post graduate training program,167,12,94000,88000,99000
+ASIC engineer,165,6,179000,165000,216000
+RF engineer,165,65,107000,96000,120000
+Associate data science,163,8,131000,116000,150000
+Full stack software engineer,163,85,132000,117000,158000
+Network administrator,163,70,92000,84000,105000
+Frontend developer,161,98,113000,98000,131000
+Quality analyst,160,96,92000,82000,106000
+Middle school teacher,159,55,57000,54000,65000
+Transportation engineer,159,38,91000,87000,107000
+Marketing manager,158,92,139000,111000,176000
+Investment analyst,157,106,137000,107000,180000
+IT manager,156,94,135000,116000,156000
+Cloud developer,154,26,139000,113000,186000
+Construction manager,153,89,116000,90000,138000
+Psychiatrist,152,91,300000,256000,330000
+Clinical fellow,150,27,98000,87000,107000
+Electronics engineer,150,34,132000,116000,161000
+Solution engineer,150,48,130000,112000,163000
+Backend engineer,149,93,178000,145000,218000
+Assistant research scientist,148,19,80000,70000,92000
+Business operations specialist,148,92,76000,61000,90000
+Assistant vice president,145,33,140000,123000,160000
+Reliability engineer,145,78,130000,105000,165000
+Software consultant,145,27,113000,103000,126000
+Machine learning scientist,144,47,183000,153000,220000
+Public relations specialist,144,92,75000,60000,87000
+Assistant research professor,142,36,83000,73000,95000
+Business system analyst,142,105,100000,90000,120000
+Cybersecurity engineer,142,54,144000,120000,162000
+Data science analyst,140,35,120000,103000,153000
+Solutions consultant,140,32,156000,130000,188000
+Backend software engineer,139,51,175000,145000,211000
+Operations analyst,139,98,83000,71000,103000
+Project leader,139,14,225000,225000,225000
+Packaging engineer,138,44,129000,109000,146000
+Product analyst,138,97,110000,93000,130000
+Test lead,138,29,101000,88000,113000
+Computer network support specialist,136,45,88000,70000,92000
+Enterprise architect,136,84,162000,141000,189000
+BI developer,135,91,114000,99000,127000
+Account manager,134,78,121000,91000,151000
+Landscape designer,134,73,75000,68000,81000
+Tax manager,134,39,142000,119000,156000
+Statistician,133,53,110000,90000,134000
+Database architect,132,68,127000,118000,146000
+Manufacturing equipment engineer,132,6,123000,108000,136000
+Assistant teaching professor,131,41,80000,67000,96000
+Cardiologist,131,88,482000,370000,582000
+"Manager, product management",131,54,178000,158000,201000
+AI scientist,129,29,200000,164000,280000
+Customer success manager,129,53,120000,110000,150000
+Computer system analyst,127,77,100000,88000,113000
+Network security engineer,127,86,114000,100000,135000
+Software engineer manager,127,23,276000,191000,290000
+Support engineer,127,40,123000,103000,139000
+Administrator,126,9,90000,83000,106000
+Neurologist,126,75,347000,300000,375000
+Analytics consultant,124,19,135000,111000,160000
+Associate data scientist,124,49,115000,98000,145000
+Math teacher,124,63,57000,52000,68000
+Science teacher,124,55,59000,52000,67000
+Attending physician,123,15,264000,225000,332000
+Auditor,122,76,83000,74000,99000
+Clinical research coordinator,122,51,67000,61000,77000
+Geotechnical engineer,122,45,91000,82000,108000
+IT business analyst,122,79,102000,92000,125000
+Data science engineer,121,42,156000,107000,184000
+"Manager, advanced analytics",121,8,134000,116000,149000
+Software engineering senior advisor,121,5,157000,147000,165000
+Database developer,120,79,113000,101000,130000
+"Engineer, software engineering",120,18,133000,116000,135000
+Budget analyst,119,77,84000,73000,90000
+Mainframe developer,119,68,110000,100000,115000
+Test automation engineer,118,70,102000,88000,118000
+Software systems engineer,117,55,126000,109000,143000
+Sourcing engineer,117,10,146000,124000,165000
+Technical business analyst,116,88,104000,93000,116000
+UI developer,116,87,109000,92000,124000
+Executive director,115,25,230000,200000,280000
+Investigator,115,14,90000,79000,115000
+QA lead,114,72,108000,92000,117000
+Project coordinator,113,81,82000,73000,91000
+QA tester,113,61,94000,87000,110000
+Verification engineer,113,21,170000,139000,215000
+Anesthesiologist,112,60,465000,400000,525000
+Java engineer,112,33,113000,103000,125000
+Endocrinologist,111,80,261000,239000,296000
+R&D engineer,110,77,121000,108000,143000
+SDET,110,66,109000,94000,128000
+Solution manager,110,6,149000,142000,161000
+Postdoctoral scholar employee,109,6,80000,74000,83000
+Postdoctoral scientist,109,8,79000,74000,83000
+Resident physician,109,33,78000,72000,84000
+Quantitative developer,108,39,170000,116000,221000
+Software applications engineer,108,15,150000,128000,166000
+Design verification engineer,107,40,157000,133000,200000
+Delivery manager,106,41,138000,125000,160000
+Business operations analyst,105,76,94000,75000,108000
+Financial quantitative analyst,105,65,93000,74000,114000
+Product marketing manager,105,63,174000,140000,201000
+Associate product manager,104,68,115000,89000,135000
+Founding engineer,104,80,180000,160000,215000
+Mathematics teacher,104,45,62000,55000,67000
+Postdoctoral research scholar,104,11,65000,62000,69000
+Programmer,104,66,97000,78000,111000
+Trader,104,31,196000,150000,250000
+Chief executive officer,103,73,239000,162000,301000
+Functional consultant,103,28,114000,96000,132000
+"Manager, data analytics",103,33,142000,121000,159000
+Technology architect,103,22,140000,123000,155000
+Accounting manager,102,89,115000,97000,139000
+Business development manager,102,71,126000,100000,164000
+Cost manager,101,20,120000,111000,142000
+Technical account manager,101,61,140000,119000,164000
+Cloud architect,100,68,153000,121000,177000
+Business development specialist,99,64,80000,67000,96000
+Fellow,99,34,85000,79000,94000
+Interventional cardiologist,99,60,600000,475000,700000
+Emergency medicine physician,98,39,416000,308000,484000
+Hardware development engineer,98,11,158000,140000,177000
+High school math teacher,96,48,65000,56000,71000
+Managing director,96,54,261000,186000,360000
+Tech ops engineer,96,7,142000,132000,150000
+IT engineer,95,65,118000,90000,141000
+Quality manager,95,76,119000,105000,140000
+Electrical design engineer,93,54,117000,91000,159000
+IT developer,93,31,133000,114000,154000
+Java analyst,93,5,127000,115000,136000
+Secondary teacher,93,12,65000,65000,65000
+Android developer,92,60,117000,106000,136000
+"Manager, operations",92,13,150000,135000,165000
+Post doctoral associate,92,15,66000,62000,70000
+Specialist software engineering,92,10,130000,115000,145000
+UI/UX designer,92,60,101000,83000,113000
+Clinical data manager,91,50,113000,97000,127000
+Cloud data engineer,91,56,110000,94000,125000
+Field application engineer,91,53,120000,104000,142000
+IT architect,90,48,149000,133000,170000
+Integration engineer,90,76,136000,117000,160000
+"Manager, IT",90,46,156000,140000,175000
+Finance manager,89,65,135000,110000,162000
+Product marketing,89,5,157000,135000,180000
+Software engineer backend,89,44,188000,160000,219000
+Clinical laboratory technologist,88,18,75000,73000,94000
+"Director, data science",88,37,207000,183000,231000
+Equipment engineer,88,23,104000,92000,115000
+Investment banking associate,87,25,175000,175000,185000
+Power BI developer,87,66,110000,96000,115000
+Subject matter expert,87,8,117000,109000,126000
+Systems architect,87,53,141000,117000,159000
+AI research scientist,86,19,226000,186000,280000
+Data science consultant,86,8,100000,96000,111000
+Mechatronics engineer,86,38,126000,103000,135000
+Software developer systems software,86,8,113000,105000,126000
+Strategic sourcing manager,86,16,157000,141000,174000
+IT specialist,85,50,100000,81000,118000
+Associate consultant,84,34,99000,80000,114000
+"Director, data engineering",84,42,201000,163000,231000
+Optometrist,84,38,150000,134000,165000
+Physician hospitalist,84,36,275000,227000,302000
+Post doctoral research associate,84,20,63000,57000,70000
+Software engineer lead,84,30,147000,135000,160000
+Statistical analyst,84,27,106000,89000,123000
+UX researcher,84,33,164000,122000,197000
+Deployment strategist,83,11,135000,120000,165000
+"Engineer, data",83,14,164000,152000,188000
+iOS developer,83,64,113000,100000,136000
+Certified teacher,82,15,66000,60000,81000
+High school teacher,82,22,61000,53000,70000
+Software development manager,82,44,176000,152000,205000
+User experience designer,82,35,119000,97000,180000
+Actuarial analyst,81,46,95000,82000,111000
+Big data engineer,81,55,116000,98000,151000
+Decision scientist,81,20,145000,126000,169000
+Environmental engineer,81,45,99000,85000,118000
+Gastroenterologist,81,50,550000,383000,610000
+Investment associate,81,53,133000,120000,179000
+Logistics engineer,81,61,81000,70000,95000
+Secondary school teacher,81,38,64000,55000,73000
+Software engineer IT,81,5,152000,139000,167000
+Application programmer analyst,80,52,98000,89000,106000
+Bioinformatics scientist,80,45,129000,103000,156000
+Engineering consultant,80,6,101000,99000,113000
+Quantitative research analyst,80,33,145000,109000,200000
+Software engineer site reliability,80,6,190000,162000,205000
+Backend developer,79,44,116000,109000,153000
+Risk analyst,79,51,108000,85000,136000
+Security analyst,79,62,105000,90000,126000
+Software quality assurance analysts and testers,79,39,88000,83000,100000
+Graduate engineer,78,19,111000,85000,129000
+Iam engineer,78,54,110000,93000,126000
+Medical lab scientist,78,39,72000,67000,79000
+Partner,78,33,356000,274000,435000
+Performance engineer,78,61,119000,98000,136000
+Risk manager,78,20,122000,109000,146000
+Spanish teacher,78,49,56000,51000,65000
+Tech lead,78,41,132000,120000,145000
+Technical product owner,78,60,119000,106000,147000
+Associate investment banking,77,9,175000,175000,175000
+Engineering analyst,77,15,138000,100000,174000
+Robotics software engineer,77,42,167000,128000,215000
+Salesforce administrator,77,61,108000,93000,124000
+Service delivery manager,77,21,138000,118000,151000
+Software development specialist,77,7,110000,107000,135000
+Integration developer,76,56,119000,105000,146000
+ML engineer,76,47,136000,114000,172000
+Professor,76,51,180000,135000,236000
+Systems software engineer,76,19,185000,142000,258000
+Advanced software engineer,75,19,146000,133000,160000
+Construction project manager,75,55,120000,100000,145000
+PEGA developer,75,46,113000,106000,117000
+Supplier industrialization engineer,75,12,160000,140000,173000
+MuleSoft developer,74,47,115000,108000,135000
+Product design engineer,74,40,150000,108000,183000
+Transportation planner,74,23,91000,81000,111000
+Application development engineer,73,19,148000,129000,162000
+Assistant professor of computer science,73,60,93000,80000,114000
+Associate veterinarian,73,40,160000,140000,181000
+Chief of staff,73,62,180000,158000,210000
+Data engineering,73,13,172000,154000,197000
+Pastor,73,41,72000,61000,81000
+QA test engineer,73,28,95000,85000,105000
+SAP ABAP developer,73,52,118000,113000,140000
+Buyer,72,48,84000,72000,95000
+Cloud DevOps engineer,72,52,113000,99000,134000
+Control systems engineer,72,32,114000,96000,137000
+Internal medicine resident,72,19,71000,69000,77000
+Manufacturing controls engineer,72,7,144000,130000,158000
+Materials engineer,72,33,136000,109000,155000
+Product security engineer,72,40,178000,138000,201000
+Research data analyst,72,29,77000,70000,88000
+Research investigator,72,5,76000,73000,95000
+Software engineering advisor,72,6,140000,129000,147000
+Logistician,71,40,91000,68000,111000
+Medical physicist,71,27,164000,114000,207000
+Product specialist,71,40,120000,99000,151000
+Software developer applications,71,33,111000,106000,114000
+Data science manager,70,35,197000,155000,249000
+Financial and investment analyst,70,34,120000,91000,160000
+General manager,70,63,145000,84000,184000
+High school science teacher,70,42,66000,55000,70000
+Research technician,70,26,50000,45000,56000
+Chief financial officer,69,61,250000,193000,318000
+Customer solutions engineer,69,6,168000,145000,200000
+Cyber security analyst,69,32,101000,95000,118000
+Specialty software engineer,69,10,155000,135000,159000
+Automation test engineer,68,50,103000,91000,117000
+Rpa developer,68,50,110000,98000,118000
+Computer systems engineers/architects,67,6,92000,81000,112000
+Design lead,67,12,109000,94000,130000
+HR specialist,67,48,80000,59000,99000
+"Manager, statistical programming",67,26,160000,145000,175000
+Portfolio manager,67,46,185000,134000,250000
+Radiologist,67,37,425000,293000,500000
+AI software engineer,66,52,145000,126000,181000
+Account executive,66,50,101000,72000,139000
+BI analyst,66,47,103000,96000,111000
+Data analytics engineer,66,53,112000,96000,130000
+Human resources specialist,66,48,74000,60000,81000
+Infectious disease physician,66,45,270000,239000,311000
+Test specialist,66,9,107000,92000,127000
+Assistant professor of economics,65,49,98000,82000,117000
+Business operations manager,65,40,132000,97000,181000
+Cqv engineer,65,24,97000,90000,103000
+Customer engineer,65,10,144000,120000,178000
+Managing consultant,65,17,161000,144000,187000
+Middle school math teacher,65,37,64000,54000,68000
+Oracle database administrator,65,50,104000,91000,124000
+Software engineer specialist,65,8,152000,141000,154000
+Tax accountant,65,56,85000,75000,100000
+AI researcher,64,30,226000,178000,265000
+Associate manager software engineering,64,7,115000,108000,126000
+Bioinformatics analyst,64,31,81000,75000,100000
+Development engineer,64,48,114000,96000,130000
+Engineering program manager,64,28,178000,158000,205000
+Quality assurance lead,64,26,110000,96000,125000
+Quality assurance specialist,64,48,91000,79000,109000
+Systems test engineer,64,20,130000,111000,146000
+Business development analyst,63,49,79000,67000,101000
+Compliance officer,63,38,90000,77000,97000
+Computer and information systems manager,63,15,196000,172000,218000
+Digital marketing specialist,63,45,68000,63000,80000
+Pharmacy manager,63,17,160000,150000,171000
+Quality assurance manager,63,56,121000,100000,145000
+SAP fico consultant,63,48,106000,96000,129000
+Service engineer,63,18,109000,95000,130000
+Tax associate,63,40,82000,69000,95000
+Visiting assistant professor,63,38,70000,60000,90000
+Algorithm engineer,62,21,151000,129000,184000
+"Director, operations",62,54,170000,129000,200000
+Instructional coordinator,62,23,85000,70000,96000
+Legal counsel,62,33,172000,154000,205000
+Paralegal,62,40,65000,58000,83000
+Post doctoral fellow,62,29,64000,58000,70000
+Project designer,62,49,83000,73000,91000
+Quantitative trader,62,27,150000,125000,200000
+SAP functional consultant,62,34,108000,96000,124000
+Sales manager,62,41,135000,103000,172000
+Software applications developer,62,24,113000,105000,125000
+Associate data engineer,61,40,114000,95000,128000
+Cloud security engineer,61,45,130000,112000,164000
+Data scientist product,61,9,196000,187000,225000
+"Director, architecture",61,13,162000,162000,172000
+"Engineer, software development",61,17,143000,129000,157000
+"Engineer, systems engineering",61,14,127000,116000,136000
+Azure data engineer,60,44,104000,87000,118000
+Computer vision engineer,60,40,159000,124000,194000
+Cyber security engineer,60,43,108000,97000,136000
+Database analyst,60,41,94000,82000,111000
+Elementary special education teacher,60,22,65000,55000,66000
+IT software engineer,60,27,145000,122000,165000
+Network architect,60,35,126000,114000,148000
+Rehabilitation counselor,60,6,49000,48000,49000
+Scheduler,60,28,130000,100000,150000
+Analog engineer,59,7,149000,134000,156000
+"Director, IT",59,38,178000,149000,222000
+Investment banking analyst,59,23,115000,110000,125000
+Mobile developer,59,22,120000,107000,139000
+Product manager technical,59,10,158000,138000,188000
+Rheumatologist,59,39,298000,275000,325000
+Specialist engineer,59,7,131000,115000,148000
+Associate engineer,58,33,100000,89000,112000
+Bioinformatician,58,27,92000,80000,120000
+Data modeler,58,35,126000,102000,135000
+Electronic design engineer,58,6,180000,155000,200000
+Global supply manager,58,24,146000,130000,160000
+Java backend developer,58,46,112000,101000,117000
+Planner,58,41,86000,71000,103000
+Team leader,58,8,188000,186000,224000
+Associate specialist,57,10,84000,79000,88000
+Design quality engineer,57,27,105000,94000,113000
+Domain architect,57,15,150000,128000,165000
+"Manager, software development engineering",57,12,200000,157000,220000
+"Manager, software engineer",57,33,184000,163000,220000
+Mental health counselor,57,19,66000,61000,75000
+Pathologist,57,44,310000,269000,350000
+Quality control analyst,57,41,82000,68000,93000
+SAP technical consultant,57,23,113000,103000,124000
+Supply chain specialist,57,39,80000,75000,92000
+System validation engineer,57,11,141000,121000,157000
+Aem developer,56,39,113000,107000,124000
+Automation tester,56,37,93000,86000,107000
+Full stack .NET developer,56,44,112000,102000,115000
+IT program manager,56,40,135000,100000,162000
+Product software engineer,56,5,158000,143000,185000
+Salesforce engineer,56,43,140000,131000,178000
+Software engineer principal,56,19,172000,149000,185000
+Design release engineer,55,17,117000,97000,134000
+Group product manager,55,30,227000,162000,286000
+"Manager, quality assurance",55,44,135000,125000,152000
+Procurement specialist,55,30,94000,80000,100000
+Software quality analyst,55,37,92000,86000,107000
+Application support engineer,54,37,117000,102000,134000
+Business process analyst,54,34,107000,89000,127000
+Chemical engineer,54,33,127000,107000,142000
+Data platform engineer,54,34,146000,124000,180000
+Dev ops engineer,54,31,133000,115000,168000
+SQL developer,54,43,108000,100000,120000
+Social worker,54,28,65000,58000,69000
+Technical writer,54,33,88000,73000,125000
+Application security engineer,53,44,140000,110000,200000
+Assistant professor clinical,53,6,243000,176000,320000
+Audit associate,53,32,81000,70000,89000
+Computer network architect,53,26,114000,108000,144000
+Power electronics engineer,53,33,145000,120000,170000
+Project scientist,53,11,80000,76000,100000
+Research and development engineer,53,29,120000,94000,147000
+Research scientist/engineer,53,5,178000,164000,211000
+Salesforce architect,53,48,154000,126000,188000
+SharePoint developer,53,42,117000,109000,138000
+Software principal engineer,53,8,189000,174000,208000
+Software senior engineer,53,5,174000,158000,183000
+Chief operating officer,52,41,213000,174000,273000
+Clinical data analyst,52,32,93000,80000,103000
+Cloud infrastructure engineer,52,40,130000,107000,197000
+Credit analyst,52,37,93000,76000,115000
+Engineering project manager,52,36,123000,108000,142000
+IT systems analyst,52,43,102000,94000,116000
+"Manager, analytics",52,31,131000,113000,168000
+Marketing research analyst,52,37,76000,61000,102000
+Supply chain planner,52,21,99000,88000,115000
+Training and development specialist,52,39,69000,61000,78000
+Angular developer,51,37,113000,92000,126000
+Continuous improvement engineer,51,30,103000,90000,116000
+Financial manager,51,38,141000,122000,195000
+Quality assurance consultant,51,10,110000,101000,125000
+Research technologist,51,15,62000,58000,71000
+Solution consultant,51,27,126000,107000,149000
+Technical recruiter,51,31,76000,66000,101000
+Web application developer,51,26,115000,100000,135000
+Analog design engineer,50,19,160000,136000,193000
+Appian developer,50,22,113000,102000,126000
+DevSecOps engineer,50,38,123000,101000,152000
+Postdoctoral research scientist,50,5,74000,72000,76000
+Project architect,50,40,100000,89000,120000
+Software analyst,50,35,104000,100000,119000
+Software validation engineer,50,17,100000,87000,108000
+Specialist data engineering,50,7,120000,115000,128000
+Systems design/architecture engineer,50,6,178000,160000,202000
+Validation specialist,50,27,97000,86000,107000
+Analytical chemist,49,36,82000,75000,102000
+Clinician,49,20,65000,62000,75000
+Computer programmer analyst,49,38,93000,86000,106000
+Data analysis manager,49,5,150000,138000,158000
+Data engineering manager,49,35,179000,159000,249000
+Integration architect,49,29,134000,124000,162000
+"Manager, business intelligence",49,35,139000,115000,155000
+Security architect,49,27,146000,125000,180000
+Technical solutions engineer,49,9,144000,109000,157000
+Technologist,49,12,132000,112000,140000
+Clinical research associate,48,25,85000,72000,108000
+Design professional,48,17,76000,71000,86000
+Distinguished engineer,48,24,221000,190000,266000
+Founding software engineer,48,35,188000,161000,215000
+Process development engineer,48,28,119000,107000,138000
+Software engineer full stack,48,34,183000,139000,214000
+Systems integration engineer,48,33,128000,100000,166000
+Assistant professor of clinical medicine,47,10,206000,161000,239000
+Assistant professor of medicine,47,10,266000,150000,350000
+Associate partner,47,7,243000,243000,243000
+Audit manager,47,28,135000,118000,146000
+Development manager,47,27,158000,131000,175000
+QA automation tester,47,22,109000,88000,125000
+Research scholar,47,8,80000,75000,94000
+Traffic engineer,47,22,98000,90000,113000
+Vice president product management,47,9,174000,160000,215000
+Android engineer,46,32,173000,145000,203000
+Clinical associate professor,46,15,201000,136000,360000
+Counsel,46,31,300000,206000,440000
+Data analytics,46,11,145000,119000,173000
+Data scientist analytics,46,12,191000,137000,224000
+Market analyst,46,36,82000,67000,100000
+Psychotherapist,46,12,80000,58000,97000
+Technology lead,46,15,139000,106000,203000
+Application analyst,45,38,96000,79000,116000
+Biomedical engineer,45,32,96000,84000,125000
+Cybersecurity analyst,45,33,107000,100000,137000
+"Director, business development",45,36,196000,137000,220000
+Dotnet developer,45,19,110000,106000,114000
+Energy engineer,45,37,97000,84000,114000
+Post doctoral scholar,45,7,65000,63000,69000
+QA manager,45,30,130000,105000,156000
+SAP developer,45,32,124000,111000,140000
+System architect,45,28,141000,115000,158000
+Teaching assistant professor,45,17,83000,66000,100000
+Web applications programmer,45,22,91000,83000,99000
+Functional analyst,44,23,113000,84000,129000
+Internal auditor,44,32,103000,88000,141000
+Kindergarten teacher,44,29,61000,54000,75000
+"Manager, finance",44,27,150000,131000,175000
+Spanish immersion teacher,44,15,57000,49000,71000
+AWS DevOps engineer,43,29,110000,100000,127000
+Assistant professor computer science,43,31,94000,79000,106000
+Assistant professor of mathematics,43,34,70000,60000,89000
+Assistant scientist,43,10,75000,69000,91000
+Cloud platform engineer,43,31,135000,108000,164000
+Cloud support engineer,43,14,134000,114000,146000
+Controller,43,35,144000,120000,177000
+Curam developer,43,7,150000,137000,161000
+Digital design engineer,43,17,156000,133000,181000
+"Director, finance",43,35,170000,150000,220000
+"Director, software development",43,24,203000,176000,266000
+Marketing data analyst,43,31,87000,74000,110000
+Middle school science teacher,43,31,62000,56000,72000
+Pricing analyst,43,31,82000,73000,90000
+Salesforce consultant,43,31,113000,102000,133000
+Technical designer,43,10,88000,80000,103000
+Demand planner,42,27,98000,86000,111000
+"Manager, biostatistics",42,13,165000,158000,174000
+Project specialist,42,20,73000,71000,92000
+Project/program manager,42,14,145000,101000,175000
+Quality control chemist,42,23,72000,66000,99000
+Software quality assurance tester,42,23,94000,91000,117000
+Supply chain engineer,42,24,103000,88000,130000
+Therapist,42,29,72000,61000,85000
+UI engineer,42,27,130000,113000,168000
+Web and digital interface designer,42,33,85000,68000,97000
+Applications development & support engineer,41,7,115000,106000,135000
+Assistant professor of finance,41,38,137000,120000,171000
+Audit senior associate,41,10,98000,93000,110000
+BI engineer,41,31,125000,106000,147000
+Bilingual elementary teacher,41,9,57000,57000,61000
+Finance analyst,41,31,100000,80000,123000
+Gcp data engineer,41,28,104000,95000,113000
+Lawyer,41,21,133000,115000,171000
+"Manager, technology",41,17,160000,125000,180000
+Product quality engineer,41,25,145000,116000,165000
+Professional services consultant,41,14,163000,112000,176000
+React developer,41,25,111000,91000,115000
+Regulatory & compliance analyst,41,27,85000,81000,98000
+Systems developer,41,30,126000,107000,145000
+Technical sales engineer,41,29,102000,92000,120000
+Technology manager,41,19,180000,160000,199000
+Architect solutions,40,6,153000,153000,183000
+Automation controls engineer,40,12,129000,113000,139000
+Business consultant,40,28,115000,98000,130000
+Digital product manager,40,24,141000,120000,155000
+"Director, technology",40,25,191000,152000,225000
+Frontend software engineer,40,14,179000,145000,218000
+General surgeon,40,33,450000,350000,502000
+IT systems engineer,40,31,120000,96000,145000
+Oracle developer,40,26,130000,113000,146000
+Pediatric hospitalist,40,27,209000,185000,232000
+Professional,40,5,81000,68000,97000
+Research professional,40,10,77000,67000,115000
+Systems design engineer,40,13,127000,117000,153000
+Applied AI engineer,39,27,175000,150000,210000
+Associate principal,39,16,245000,170000,276000
+Autonomy engineer,39,12,164000,120000,210000
+Computational biologist,39,16,105000,86000,135000
+Elementary dual language immersion teacher,39,8,80000,71000,87000
+"Engineer, DevOps",39,17,145000,133000,166000
+Hematologist/oncologist,39,22,500000,429000,555000
+IT director,39,25,192000,159000,215000
+Java software engineer,39,25,132000,114000,150000
+Manufacturing quality engineer,39,30,113000,98000,136000
+Materials scientist,39,20,118000,103000,141000
+Network and systems administrator,39,19,90000,85000,108000
+Power systems engineer,39,19,141000,117000,164000
+Product operations manager,39,22,150000,113000,175000
+Program director,39,25,127000,71000,163000
+Quality engineering manager,39,18,146000,132000,156000
+Regulatory affairs associate,39,25,81000,66000,95000
+SAP analyst,39,32,96000,81000,128000
+Systems development engineer,39,9,182000,158000,213000
+Assistant professor of management,38,31,113000,100000,137000
+Associate staff scientist,38,7,74000,68000,77000
+Athletic trainer,38,26,55000,52000,60000
+Clinical lab technologist,38,5,108000,95000,116000
+Customer support engineer,38,14,115000,99000,139000
+"Director, product",38,31,215000,176000,243000
+"Engineer, quality",38,22,130000,110000,151000
+Management consultant,38,18,125000,109000,149000
+Optical engineer,38,21,144000,119000,159000
+Security consultant,38,15,121000,102000,155000
+Technical artist,38,21,131000,96000,159000
+AI architect,37,32,157000,125000,171000
+Bilingual teacher,37,7,58000,54000,63000
+Computational scientist,37,17,120000,113000,140000
+Customer success engineer,37,21,130000,112000,147000
+Embedded engineer,37,26,120000,98000,132000
+"Engineer, applications",37,8,157000,145000,182000
+Financial specialist,37,23,73000,67000,75000
+IT software developer,37,9,143000,132000,152000
+Network support specialist,37,9,83000,78000,93000
+Project controls specialist,37,26,100000,86000,116000
+Software QA analyst,37,28,91000,79000,103000
+Team lead,37,22,125000,109000,152000
+User experience researcher,37,15,136000,115000,166000
+.NET full stack developer,36,33,112000,97000,119000
+Azure DevOps engineer,36,25,110000,88000,123000
+Calibration engineer,36,10,107000,93000,127000
+Commissioning engineer,36,29,106000,91000,122000
+Embedded systems engineer,36,27,108000,100000,123000
+Job captain,36,20,93000,80000,95000
+Logistics specialist,36,30,70000,64000,80000
+"Manager, data scientist",36,19,162000,145000,171000
+"Manager, program management",36,18,157000,128000,182000
+Performance test engineer,36,29,97000,90000,125000
+Physician assistant,36,29,132000,125000,151000
+SAP basis administrator,36,26,134000,102000,143000
+Software development lead,36,9,132000,113000,140000
+Software tester,36,22,105000,89000,122000
+Sustainability specialist,36,18,102000,84000,131000
+UX/UI designer,36,26,113000,94000,128000
+AI product manager,35,27,124000,102000,156000
+Applied researcher,35,5,185000,148000,196000
+Clinical lab scientist,35,8,76000,73000,89000
+Computer systems administrator,35,21,87000,87000,91000
+"Director, cloud engineering",35,5,162000,157000,164000
+Dual immersion teacher,35,7,75000,58000,83000
+Operations associate,35,31,78000,69000,95000
+Qc chemist,35,19,76000,70000,85000
+Salesforce business analyst,35,24,106000,97000,125000
+Software engineering lead,35,13,154000,141000,175000
+Technical delivery manager,35,21,132000,118000,155000
+Urban designer,35,15,84000,77000,99000
+Accounting analyst,34,30,84000,71000,94000
+Acupuncturist,34,13,79000,76000,94000
+Applications analyst,34,23,123000,105000,137000
+Art director,34,21,98000,90000,126000
+Computer application programmer,34,8,89000,85000,90000
+Customer service engineer,34,5,99000,94000,113000
+Data analytics manager,34,29,142000,118000,160000
+Data developer,34,24,116000,97000,125000
+IT business systems analyst,34,27,116000,91000,139000
+Java AWS developer,34,24,102000,95000,110000
+Landscape architect,34,26,83000,72000,97000
+Neonatologist,34,25,278000,247000,313000
+Operation research analyst,34,24,80000,70000,93000
+Physician pediatrician,34,15,265000,235000,287000
+Production manager,34,30,120000,98000,140000
+Pulmonary/critical care physician,34,20,400000,350000,450000
+SDET engineer,34,27,93000,85000,113000
+Software engineer AI,34,20,176000,132000,190000
+Software quality assurance engineer and tester,34,7,101000,88000,110000
+Tax analyst,34,11,97000,81000,118000
+Technical leader,34,10,114000,102000,139000
+Technology analyst,34,18,109000,90000,124000
+Advisor,33,6,152000,132000,170000
+Assistant engineer,33,11,86000,80000,94000
+Assistant professor of instruction,33,13,72000,61000,87000
+Assistant professor of marketing,33,30,129000,107000,169000
+Associate architect,33,17,132000,96000,165000
+Associate project manager,33,24,91000,79000,109000
+CAD engineer,33,15,130000,107000,179000
+Computer and information research scientist,33,15,172000,140000,209000
+"Director, software engineer",33,14,165000,155000,193000
+Full stack software developer,33,25,125000,104000,150000
+GIS analyst,33,22,90000,77000,105000
+Industrial production manager,33,8,164000,113000,186000
+Java full stack engineer,33,27,117000,104000,135000
+Lighting designer,33,22,75000,68000,82000
+Product support engineer,33,20,128000,114000,140000
+Quality assurance,33,15,121000,99000,136000
+Research instructor,33,11,75000,70000,80000
+Research software engineer,33,15,125000,92000,177000
+Resident engineer,33,26,127000,109000,140000
+Sales operations analyst,33,27,116000,97000,136000
+Software engineering architect,33,6,186000,147000,321000
+Structural designer,33,23,84000,76000,91000
+Technical project lead,33,11,110000,102000,121000
+AWS data engineer,32,26,106000,91000,121000
+Accountants and auditors,32,12,90000,90000,95000
+Algorithm developer,32,6,198000,185000,200000
+Analytical scientist,32,20,99000,86000,114000
+Application support analyst,32,21,115000,92000,142000
+Applications programmer,32,19,106000,92000,129000
+Cae engineer,32,26,104000,95000,125000
+Compliance analyst,32,27,86000,75000,105000
+Computer system engineer,32,20,93000,81000,118000
+Construction engineer,32,15,95000,83000,110000
+Data manager,32,24,101000,80000,124000
+Field applications engineer,32,21,150000,140000,162000
+Financial data analyst,32,23,94000,85000,108000
+Genetic counselor,32,17,92000,84000,108000
+Machine learning manager,32,5,249000,216000,318000
+Medical laboratory technologist,32,20,67000,60000,80000
+Software product manager,32,14,161000,139000,181000
+Support analyst,32,17,92000,75000,115000
+Tableau developer,32,27,113000,108000,120000
+Technical engineer,32,23,110000,96000,127000
+Tester,32,13,91000,80000,104000
+Vdc engineer,32,8,93000,90000,97000
+AWS cloud engineer,31,20,115000,101000,144000
+Accounting specialist,31,25,73000,69000,87000
+Biochemist,31,10,80000,50000,116000
+Computer science teacher,31,19,62000,54000,69000
+Consulting/principal software engineer,31,7,165000,150000,171000
+Design coordinator,31,10,83000,78000,88000
+Healthcare data analyst,31,21,88000,73000,103000
+Implementation engineer,31,26,135000,100000,158000
+Information systems analyst,31,11,135000,90000,157000
+Medical fellow,31,7,77000,72000,80000
+Music teacher,31,14,63000,57000,69000
+Orthodontist,31,15,287000,240000,308000
+Program coordinator,31,23,66000,57000,83000
+QA specialist,31,19,95000,79000,105000
+Registered dietitian,31,17,77000,66000,85000
+Snowflake developer,31,24,113000,106000,117000
+Software development advisor,31,5,127000,112000,129000
+Software engineer data engineering,31,8,167000,159000,193000
+Supply chain consultant,31,11,100000,95000,136000
+Test manager,31,13,124000,103000,135000
+Workday consultant,31,20,113000,106000,132000
+.NET programmer,30,22,95000,80000,102000
+ASIC design engineer,30,12,163000,156000,188000
+Assistant professor of mechanical engineering,30,20,92000,88000,103000
+Assistant professor of practice,30,11,81000,71000,99000
+Cloud operations engineer,30,23,122000,98000,152000
+Cost accountant,30,23,72000,61000,94000
+Cost engineer,30,21,115000,88000,130000
+Data governance analyst,30,15,110000,99000,125000
+Data management analyst,30,9,90000,73000,97000
+"Engineer, II software",30,11,117000,99000,156000
+"Engineer, cloud",30,7,191000,153000,220000
+Esl teacher,30,19,54000,51000,56000
+Full stack web developer,30,24,93000,82000,110000
+Head of engineering,30,27,228000,186000,300000
+High school spanish teacher,30,25,59000,53000,67000
+Middle school special education teacher,30,13,65000,54000,72000
+Mobile engineer,30,16,165000,140000,197000
+Project controls analyst,30,13,95000,90000,110000
+Project director,30,18,151000,113000,162000
+Psychologist,30,27,99000,85000,131000
+Research manager,30,16,90000,90000,127000
+Software test automation engineer,30,11,124000,110000,138000
+System design engineer,30,13,171000,159000,190000
+Treasury analyst,30,23,109000,94000,128000
+Analyst investment banking,29,6,120000,110000,125000
+Artificial intelligence engineer,29,16,126000,111000,171000
+Assistant manager,29,11,96000,83000,104000
+English teacher,29,18,57000,52000,62000
+Formulation scientist,29,24,90000,76000,104000
+Forward deployed AI engineer,29,6,160000,145000,190000
+Head of product,29,26,210000,164000,275000
+IT security analyst,29,23,98000,85000,107000
+Intermediate designer,29,12,93000,80000,100000
+Legal assistant,29,12,64000,58000,72000
+Mainframe programmer,29,17,86000,80000,90000
+Manufacturing process engineer,29,25,107000,84000,115000
+Middleware engineer,29,25,114000,101000,132000
+Neurohospitalist,29,17,367000,350000,400000
+Pharmacist in charge,29,29,139000,123000,146000
+Product architect,29,15,146000,105000,165000
+Product developer,29,12,122000,110000,135000
+Production planner,29,21,95000,77000,110000
+Project analyst,29,22,95000,83000,111000
+Pulmonary and critical care physician,29,21,395000,298000,450000
+Regulatory and compliance analyst,29,13,82000,81000,94000
+Roman catholic priest,29,15,47000,42000,54000
+SAP functional analyst,29,17,135000,120000,150000
+Sales analyst,29,18,90000,75000,100000
+System test engineer,29,20,130000,101000,159000
+Technical marketing engineer,29,8,151000,139000,184000
+Accounting associate,28,18,80000,69000,92000
+Analytics developer,28,9,104000,94000,112000
+Assistant professor of accounting,28,23,145000,124000,167000
+Associate manager,28,8,132000,119000,140000
+Azure cloud engineer,28,21,103000,92000,133000
+Bridge engineer,28,18,110000,96000,132000
+Business developer,28,5,164000,144000,169000
+Business operation specialist,28,21,74000,66000,81000
+Computer hardware engineer,28,9,140000,99000,174000
+Consulting engineer,28,8,116000,106000,128000
+"Director, data analytics",28,19,178000,156000,190000
+Implementation consultant,28,8,122000,111000,131000
+Information systems engineer,28,16,130000,91000,165000
+"Manager, application development",28,18,160000,145000,186000
+"Manager, data engineer",28,15,162000,133000,187000
+"Manager, strategic finance",28,7,176000,152000,182000
+Plant manager,28,25,160000,133000,177000
+Product marketing engineer,28,18,162000,136000,199000
+Quality test engineer,28,11,119000,109000,125000
+Release engineer,28,26,131000,111000,156000
+Sailpoint developer,28,18,113000,101000,116000
+Software developer/engineer,28,13,141000,115000,151000
+Sqa engineer,28,16,97000,92000,113000
+Test architect,28,17,115000,100000,133000
+Analytics manager,27,21,135000,119000,144000
+Associate researcher,27,9,88000,68000,107000
+Associate vice president,27,19,200000,174000,222000
+BI ETL developer,27,5,116000,99000,123000
+Business intelligence specialist,27,21,106000,91000,122000
+Clinical data scientist,27,12,128000,95000,145000
+Computer systems architect,27,21,116000,97000,146000
+Credit risk analyst,27,17,115000,98000,138000
+Data engineer specialist,27,5,141000,131000,149000
+Data warehouse developer,27,24,115000,110000,122000
+"Director, analytics",27,21,175000,159000,211000
+"Engineer, in training",27,15,78000,74000,87000
+Family physician,27,19,280000,250000,300000
+IT data analyst,27,15,107000,96000,119000
+"Manager, quality engineering",27,21,151000,125000,170000
+Marketing director,27,19,121000,93000,155000
+Mobile application developer,27,19,113000,103000,121000
+Nocturnist,27,11,280000,250000,306000
+Nurse practitioner,27,23,154000,131000,163000
+Peoplesoft developer,27,15,118000,115000,136000
+Physician family medicine,27,14,203000,181000,230000
+President,27,20,260000,214000,350000
+Project controls engineer,27,21,124000,98000,139000
+Release manager,27,20,128000,115000,141000
+Research coordinator,27,14,66000,60000,72000
+SAP ABAP consultant,27,19,115000,110000,131000
+Software engineering director,27,8,180000,157000,201000
+Strategic project lead,27,5,150000,120000,157000
+Technical support specialist,27,15,96000,80000,122000
+Test analyst,27,21,95000,91000,101000
+Water resources engineer,27,13,106000,93000,126000
+iOS engineer,27,22,139000,122000,184000
+Application development analyst,26,17,111000,104000,123000
+Bioinformatics engineer,26,17,125000,87000,145000
+Communications specialist,26,20,65000,60000,73000
+Computer scientist,26,12,102000,91000,148000
+Design manager,26,20,140000,112000,207000
+Golang developer,26,18,110000,95000,117000
+HR generalist,26,15,85000,72000,130000
+High school special education teacher,26,12,64000,53000,66000
+IT auditor,26,19,108000,98000,111000
+Machine learning research scientist,26,13,220000,200000,250000
+"Manager, regulatory affairs",26,23,150000,124000,161000
+Mgr engineering,26,9,183000,163000,231000
+Operations specialist,26,21,78000,67000,94000
+Parochial vicar,26,11,49000,42000,59000
+Physician internal medicine,26,14,274000,239000,300000
+Research chemist,26,17,106000,97000,121000
+SAP sd consultant,26,19,113000,103000,136000
+SAP solution architect,26,19,141000,130000,157000
+SQL database administrator,26,19,93000,87000,106000
+Software automation engineer,26,21,110000,103000,122000
+Specialist data science,26,8,141000,129000,160000
+System software engineer,26,11,172000,149000,203000
+Visual designer,26,23,100000,77000,146000
+Analyst data science,25,11,116000,109000,134000
+Assistant professor of research,25,8,70000,63000,75000
+Associate teaching professor,25,13,88000,82000,112000
+Business analytics,25,5,161000,141000,176000
+Clinical instructor,25,10,131000,77000,150000
+Construction estimator,25,18,86000,81000,110000
+Cost analyst,25,18,78000,70000,95000
+Data quality analyst,25,21,98000,85000,106000
+"Engineer, machine learning",25,10,173000,152000,190000
+"Engineer, systems",25,10,134000,124000,141000
+Experience designer,25,13,128000,110000,152000
+Food scientist,25,21,92000,79000,105000
+Health informatics specialist,25,22,85000,80000,91000
+Information management analyst,25,6,90000,85000,106000
+Instructional designer,25,21,72000,66000,83000
+Internal medicine hospitalist,25,9,245000,223000,301000
+Legal analyst,25,18,71000,66000,78000
+Maintenance engineer,25,18,94000,80000,114000
+Member of the technical staff,25,9,180000,168000,420000
+Microbiologist,25,21,76000,63000,91000
+Operations research scientist,25,12,150000,126000,166000
+Oracle DBA,25,18,101000,95000,120000
+Program analyst,25,20,110000,80000,124000
+R&D scientist,25,19,93000,83000,110000
+Storage engineer,25,21,115000,95000,125000
+UX engineer,25,10,117000,108000,204000
+Vp of engineering,25,21,225000,185000,270000
+Actuarial associate,24,11,120000,111000,127000
+Advanced analytics,24,5,159000,141000,171000
+Analyst i software engineering,24,5,106000,102000,113000
+Assistant professor of engineering,24,18,85000,74000,96000
+Assistant researcher,24,6,108000,100000,119000
+Associate technical architect,24,7,129000,120000,146000
+Big data developer,24,20,110000,101000,121000
+Board certified behavior analyst,24,15,92000,87000,97000
+Engineering lead,24,16,160000,138000,206000
+Environmental scientist,24,22,80000,71000,99000
+Epidemiologist,24,18,94000,86000,105000
+Financial accountant,24,17,97000,88000,100000
+Java architect,24,23,113000,107000,129000
+"Manager, accounting",24,20,150000,121000,174000
+Medical director,24,20,265000,191000,319000
+Medical doctor,24,7,270000,222000,333000
+Mine engineer,24,9,106000,103000,108000
+Portfolio analyst,24,22,123000,95000,138000
+Project controls manager,24,14,140000,120000,159000
+Python programmer,24,16,82000,75000,91000
+Quality control manager,24,18,110000,98000,128000
+Reporter,24,14,63000,55000,64000
+Research data scientist,24,9,108000,95000,139000
+SAS programmer,24,17,97000,89000,123000
+Software engineer applications,24,15,156000,136000,179000
+.NET engineer,23,11,110000,101000,126000
+AI developer,23,19,116000,110000,136000
+Actuary,23,17,176000,158000,192000
+Assistant clinical professor,23,11,157000,115000,244000
+Assistant professor of chemistry,23,22,65000,60000,75000
+Associate director technology,23,5,151000,127000,175000
+Biological scientist,23,6,72000,62000,76000
+Data integration engineer,23,18,113000,100000,131000
+Data scientist product analytics,23,6,216000,182000,235000
+Database admin,23,13,97000,92000,115000
+Digital marketing analyst,23,20,72000,62000,81000
+"Engineer, firmware",23,8,163000,143000,181000
+"Engineer, process",23,16,124000,94000,134000
+Failure analysis engineer,23,13,126000,93000,152000
+Founding member of technical staff,23,14,250000,213000,300000
+HR business partner,23,17,146000,121000,195000
+Hardware design engineer,23,15,141000,124000,225000
+Healthcare business analyst,23,11,103000,96000,107000
+Hris analyst,23,23,100000,87000,119000
+Machine learning research engineer,23,16,230000,185000,300000
+"Manager, business development",23,15,156000,145000,179000
+"Manager, clinical data management",23,13,166000,149000,183000
+"Manager, technical program management",23,13,227000,174000,256000
+Network engineer deployment & support,23,7,164000,148000,187000
+Product operations,23,7,180000,167000,205000
+Production support engineer,23,14,118000,109000,131000
+Project scheduler,23,17,110000,91000,145000
+SAP business analyst,23,21,130000,101000,142000
+SAP security consultant,23,14,104000,97000,120000
+Salesforce marketing cloud developer,23,15,126000,113000,135000
+Snowflake data engineer,23,13,109000,97000,128000
+Software QA analyst and tester,23,8,84000,74000,93000
+Software data engineer,23,16,116000,107000,133000
+Software development test engineer,23,14,130000,102000,156000
+Superintendent,23,15,120000,100000,139000
+Supplier development engineer,23,14,110000,104000,122000
+Systems consultant,23,6,97000,88000,106000
+Technical director,23,19,183000,146000,219000
+Technology specialist,23,14,134000,94000,156000
+Transportation analyst,23,7,97000,93000,101000
+Vice president of engineering,23,21,250000,222000,286000
+AWS engineer,22,16,108000,93000,114000
+Applications architect,22,13,157000,136000,167000
+Applied research scientist,22,10,209000,129000,226000
+Architectural associate,22,18,70000,67000,76000
+Business architect,22,12,129000,119000,144000
+Construction project engineer,22,17,89000,74000,114000
+Corporate associate,22,9,230000,221000,353000
+Corporate counsel,22,19,198000,169000,229000
+Critical care nurse,22,7,82000,75000,87000
+Data warehouse specialist,22,11,118000,111000,132000
+Databricks engineer,22,15,114000,110000,132000
+Device engineer,22,8,129000,123000,136000
+"Director, IT product management",22,5,156000,141000,162000
+"Engineer, site reliability",22,7,143000,124000,151000
+Financial controller,22,19,121000,98000,140000
+Game designer,22,11,91000,88000,136000
+Informatica developer,22,18,113000,109000,125000
+Intensive care unit nurse specialist,22,5,84000,83000,98000
+Market research analyst and marketing specialist,22,16,76000,73000,110000
+Materials planner,22,9,94000,88000,106000
+Mental health therapist,22,11,71000,63000,74000
+Mgr software engineering,22,11,196000,157000,210000
+Net developer,22,19,111000,101000,132000
+Perception engineer,22,15,184000,162000,200000
+Purchasing manager,22,18,123000,105000,150000
+Quality assurance tester,22,14,101000,100000,115000
+Software development,22,7,172000,145000,185000
+Software engineer iOS,22,12,214000,175000,224000
+Strategy analyst,22,14,114000,92000,153000
+Sw test engineer,22,6,136000,123000,163000
+Vice president trader,22,6,225000,218000,285000
+AI research engineer,21,17,180000,176000,210000
+AWS developer,21,15,113000,109000,114000
+Account director,21,14,150000,136000,176000
+Application development manager,21,10,139000,127000,165000
+Assistant professor of pediatrics,21,6,240000,207000,275000
+Assurance manager,21,6,118000,107000,125000
+Business intelligence manager,21,11,132000,120000,143000
+Business solutions analyst,21,11,118000,96000,126000
+Chiropractor,21,17,88000,82000,102000
+Clinical associate,21,5,218000,103000,303000
+Clinical documentation specialist,21,14,73000,65000,74000
+Cloud solutions architect,21,17,114000,110000,145000
+Construction cost estimator,21,16,75000,70000,90000
+Data specialist,21,17,104000,74000,133000
+Data warehouse analyst,21,12,129000,101000,143000
+Development expert,21,6,193000,177000,207000
+Diagnostic radiologist,21,9,411000,325000,425000
+"Director, business intelligence",21,17,179000,142000,205000
+Fashion designer,21,12,63000,56000,87000
+Finance associate,21,16,85000,68000,138000
+Functional safety engineer,21,14,125000,117000,136000
+General and operations manager,21,15,90000,63000,163000
+Geologist,21,16,104000,77000,125000
+Health education specialist,21,15,61000,52000,66000
+IT support specialist,21,17,70000,57000,95000
+"Manager, data management",21,17,154000,141000,170000
+"Manager, systems engineering",21,12,175000,149000,189000
+Manufacturing design engineer,21,9,145000,115000,159000
+Market research analysts and marketing specialists,21,14,97000,75000,104000
+Mechanical designer,21,18,78000,72000,83000
+Office engineer,21,16,108000,91000,119000
+Platform architect,21,15,160000,144000,179000
+Post doctoral research fellow,21,10,78000,72000,80000
+Procurement analyst,21,18,83000,69000,104000
+Product data analyst,21,16,112000,96000,125000
+Qc analyst,21,13,68000,60000,85000
+Quality assurance associate,21,13,73000,60000,77000
+Quality senior engineer,21,6,106000,92000,111000
+Resident physician in internal medicine,21,6,86000,67000,89000
+Software developer engineer in test,21,14,102000,90000,113000
+Software engineer integrations,21,13,159000,117000,214000
+Software quality test engineer,21,9,91000,89000,118000
+Strategy and operations lead,21,5,206000,196000,208000
+Supply planner,21,17,95000,89000,113000
+Systems specialist,21,10,101000,90000,136000
+Web designer,21,13,83000,77000,111000
+Analyst programmer,20,8,108000,96000,111000
+Application scientist,20,12,103000,97000,112000
+Application software engineer,20,8,140000,119000,169000
+Applied machine learning engineer,20,9,218000,188000,236000
+Applied machine learning scientist,20,7,153000,141000,173000
+Architectural staff,20,8,79000,72000,86000
+Associate credit risk,20,5,96000,95000,125000
+Associate strategic finance,20,5,126000,121000,143000
+Business analysis manager,20,5,135000,119000,158000
+Business management analyst,20,14,102000,94000,115000
+Category manager,20,8,105000,93000,149000
+Clinical director,20,16,94000,90000,113000
+Clinical nurse,20,9,87000,73000,126000
+Compliance specialist,20,18,95000,76000,104000
+Data programmer,20,5,92000,86000,98000
+Data solutions engineer,20,11,118000,90000,143000
+DevOps architect,20,16,132000,120000,151000
+"Director, product marketing",20,16,234000,209000,257000
+"Director, sales",20,16,200000,143000,231000
+Electrical designer,20,14,91000,80000,109000
+Embedded controls engineer,20,8,103000,96000,115000
+"Engineer, manufacturing",20,8,91000,82000,108000
+Engineering supervisor,20,18,129000,117000,143000
+Expert software engineer,20,10,166000,152000,188000
+Fp&a analyst,20,18,99000,88000,115000
+Head of operations,20,12,155000,117000,231000
+Human resources business partner,20,14,112000,103000,119000
+IT programmer analyst,20,9,145000,130000,157000
+Information systems manager,20,11,156000,128000,177000
+Java computer programmer,20,8,85000,80000,90000
+Machine learning researcher,20,14,185000,147000,200000
+Market intelligence analyst,20,11,90000,78000,118000
+Marketing associate,20,18,82000,70000,89000
+Marketing operations manager,20,11,140000,134000,154000
+Marketing strategist,20,14,80000,70000,98000
+Oracle applications developer,20,8,135000,121000,150000
+Pediatric cardiologist,20,12,263000,250000,374000
+Peoplesoft consultant,20,11,121000,115000,141000
+Performance marketing manager,20,13,147000,111000,172000
+Photonics engineer,20,9,147000,120000,163000
+Program associate,20,12,72000,63000,137000
+Project consultant,20,7,95000,87000,100000
+Quality reliability engineer,20,5,131000,120000,134000
+Scientist quality control,20,6,98000,84000,107000
+Software development team lead,20,7,155000,129000,175000
+Software engineer Java,20,13,126000,113000,150000
+Software engineer data platform,20,16,212000,168000,222000
+Software engineer infrastructure,20,16,203000,184000,220000
+Software engineer robotics,20,7,150000,139000,222000
+Sourcing specialist,20,11,95000,82000,100000
+Strategic projects lead,20,6,190000,174000,200000
+Stress engineer,20,13,117000,106000,138000
+Systems reliability engineer,20,10,116000,111000,139000
+Technical data analyst,20,11,153000,111000,173000
+Thermal engineer,20,16,149000,108000,165000
+Web administrator,20,15,92000,77000,95000
+Wireless engineer,20,11,122000,117000,142000
+AI/ML software engineer,19,8,140000,124000,160000
+Application systems analyst,19,8,90000,82000,96000
+Assistant controller,19,17,117000,86000,150000
+Associate director biostatistics,19,14,200000,176000,213000
+Associate infrastructure engineer,19,6,123000,115000,140000
+Associate investments,19,17,150000,130000,178000
+Associate portfolio manager,19,13,165000,150000,200000
+BIM coordinator,19,11,85000,79000,99000
+Business analytics manager,19,17,128000,114000,152000
+Business systems engineer,19,10,150000,129000,175000
+Clinical pharmacist,19,14,124000,120000,137000
+Computer teacher,19,5,52000,46000,54000
+Control engineer,19,12,132000,119000,183000
+Critical care physician,19,14,437000,416000,491000
+Csv engineer,19,13,103000,93000,114000
+Data quality engineer,19,13,106000,94000,115000
+EDI analyst,19,13,120000,107000,130000
+EDI developer,19,12,111000,102000,121000
+Electrical controls engineer,19,17,104000,90000,120000
+Facilities engineer,19,14,112000,92000,133000
+Financial engineer,19,11,125000,87000,145000
+Full stack programmer,19,11,98000,90000,110000
+Hadoop developer,19,14,108000,103000,116000
+Histotechnologist,19,10,61000,56000,72000
+IT applications engineer,19,8,136000,128000,158000
+IT product manager,19,17,131000,104000,178000
+IT support engineer,19,14,105000,86000,115000
+Implementation specialist,19,13,116000,103000,132000
+Infrastructure architect,19,16,150000,131000,164000
+Interventional radiologist,19,15,591000,518000,619000
+Java application developer,19,16,115000,105000,128000
+Lab engineer,19,8,94000,85000,123000
+Lab manager,19,13,80000,56000,89000
+MES engineer,19,14,95000,89000,105000
+"Manager, development",19,14,165000,146000,182000
+"Manager, quality control",19,8,129000,111000,147000
+Network support engineer,19,13,79000,71000,113000
+Physical education teacher,19,8,54000,54000,54000
+Process control engineer,19,16,107000,96000,138000
+Producer,19,13,99000,86000,128000
+Product lead,19,15,161000,131000,219000
+Product marketing specialist,19,17,99000,75000,107000
+Production supervisor,19,15,95000,81000,105000
+Purchasing specialist,19,9,65000,63000,72000
+Quality specialist,19,15,96000,78000,106000
+Quantitative strategist,19,10,175000,148000,192000
+SAP ewm consultant,19,13,108000,94000,116000
+SRE engineer,19,16,125000,106000,134000
+Salesforce technical architect,19,15,165000,155000,173000
+Security researcher,19,6,181000,132000,210000
+Security software engineer,19,11,226000,163000,265000
+Software application engineer,19,11,118000,101000,142000
+Software engineer Android,19,12,208000,184000,228000
+Software engineer platform,19,10,188000,167000,205000
+Software integration engineer,19,17,115000,104000,145000
+System integration engineer,19,16,134000,123000,166000
+Vdc manager,19,11,116000,115000,131000
+Advanced quality engineer,18,10,98000,93000,127000
+Analyst data analytics,18,10,99000,95000,113000
+Android software engineer,18,12,186000,163000,248000
+Associate business analyst,18,15,82000,73000,93000
+Associate physician,18,8,290000,250000,320000
+Automation architect,18,15,122000,108000,147000
+Business systems consultant,18,10,131000,110000,145000
+Chief product officer,18,15,159000,140000,225000
+Cloud network engineer,18,14,138000,107000,151000
+Data management specialist,18,9,111000,105000,119000
+Data warehousing specialist,18,10,132000,120000,140000
+Digital engineer,18,7,145000,128000,160000
+Digital marketing manager,18,14,114000,85000,121000
+Digital marketing strategist,18,9,82000,82000,87000
+"Director, consulting services",18,5,152000,133000,167000
+"Director, product development",18,17,179000,156000,198000
+"Director, program management",18,16,200000,173000,259000
+"Director, quality",18,14,170000,157000,200000
+"Director, quality assurance",18,16,159000,147000,195000
+"Director, regulatory affairs",18,14,204000,190000,223000
+Energy analyst,18,12,99000,86000,113000
+"Engineer, automation",18,11,130000,115000,162000
+"Engineer, cybersecurity",18,6,181000,137000,214000
+"Engineer, product engineering",18,5,141000,129000,149000
+Enterprise applications engineer,18,7,146000,136000,156000
+FPGA engineer,18,12,180000,161000,211000
+Generative AI engineer,18,15,140000,113000,159000
+Human resource specialist,18,14,70000,57000,77000
+Intern architect,18,15,74000,66000,78000
+Internist,18,12,239000,200000,260000
+Lab technician,18,10,56000,50000,60000
+Logistics manager,18,14,103000,78000,133000
+"Manager, site reliability engineering",18,17,181000,168000,190000
+Marketing data scientist,18,9,175000,126000,193000
+Medical scientist,18,10,100000,75000,171000
+Operation manager,18,9,97000,62000,123000
+Oracle PL/SQL developer,18,15,114000,108000,132000
+Power platform developer,18,16,100000,84000,110000
+Procurement manager,18,15,124000,112000,158000
+Project estimator,18,15,107000,87000,119000
+SAP architect,18,16,133000,121000,150000
+SQL server DBA,18,11,107000,97000,123000
+Scientist product development,18,10,113000,110000,124000
+Search marketing strategist,18,15,90000,63000,96000
+Software developer in test,18,10,104000,97000,140000
+Software engineer data,18,14,189000,148000,204000
+Strategy manager,18,15,144000,126000,168000
+Teacher special education,18,6,60000,56000,80000
+Technical advisor,18,12,144000,122000,159000
+Vice president sales,18,7,239000,191000,259000
+Workday developer,18,15,117000,107000,133000
+API developer,17,13,114000,102000,139000
+Academic advisor,17,14,54000,52000,57000
+Assistant professor of biology,17,17,65000,60000,72000
+Automation QA engineer,17,12,88000,76000,108000
+Automation developer,17,11,101000,91000,115000
+Bizops engineer,17,7,97000,97000,119000
+Brand designer,17,15,120000,95000,152000
+Chief architect,17,15,240000,209000,265000
+Computer software engineer,17,11,104000,95000,109000
+Corporate strategy manager,17,5,143000,128000,170000
+Data consultant,17,9,116000,102000,138000
+Data scientist lead,17,6,135000,121000,159000
+DevOps cloud engineer,17,15,113000,102000,130000
+"Engineer, data engineering",17,9,158000,140000,175000
+Engineering director,17,16,200000,169000,309000
+Engineering team lead,17,11,147000,143000,153000
+Financial systems analyst,17,15,103000,90000,135000
+Hardware systems engineer,17,7,160000,135000,160000
+IT quality assurance analyst,17,13,120000,113000,125000
+IT security engineer,17,14,107000,95000,124000
+"Manager, corporate strategy",17,12,169000,152000,190000
+Marketing consultant,17,11,83000,75000,86000
+Material planner,17,12,74000,65000,85000
+Mechanical project engineer,17,12,118000,110000,125000
+Metallurgist,17,12,108000,103000,119000
+Middle school spanish teacher,17,13,62000,56000,65000
+Non invasive cardiologist,17,17,513000,475000,575000
+Physician internist,17,10,281000,264000,316000
+Policy analyst,17,12,83000,72000,88000
+Preconstruction manager,17,15,170000,116000,182000
+Process automation engineer,17,13,129000,109000,135000
+Pulmonologist,17,13,450000,300000,500000
+Quality control engineer,17,16,88000,73000,105000
+Quality engineering lead,17,11,125000,114000,137000
+Quantitative risk analyst,17,13,128000,105000,150000
+Research associate professor,17,14,100000,90000,138000
+SAP software developer,17,9,115000,109000,130000
+Sales director,17,13,149000,134000,194000
+Salesforce technical lead,17,15,135000,120000,160000
+Secondary mathematics teacher,17,11,56000,52000,66000
+Service now developer,17,11,114000,112000,132000
+Software development director,17,5,218000,204000,261000
+Software engineer QA,17,12,106000,92000,117000
+Specialist product management,17,11,126000,103000,146000
+Strategist,17,15,100000,90000,145000
+Surveyor,17,7,125000,101000,157000
+Tech lead manager,17,8,310000,286000,352000
+Urologist,17,13,500000,465000,575000
+Validation analyst,17,9,103000,100000,113000
+Vice president of operations,17,10,230000,170000,230000
+Visiting instructor,17,8,65000,57000,72000
+AI solutions architect,16,14,137000,110000,171000
+Analytics lead,16,11,130000,115000,155000
+Application consultant,16,10,131000,117000,152000
+Assistant product manager,16,7,110000,93000,115000
+Associate actuary,16,12,136000,126000,151000
+Associate director software engineering,16,12,205000,170000,226000
+Associate research,16,6,155000,112000,175000
+Associate systems engineer,16,7,115000,101000,135000
+Classroom teacher,16,9,60000,53000,70000
+Clinical dietitian,16,12,69000,63000,75000
+Cloud software engineer,16,13,135000,95000,146000
+Commodity manager,16,12,143000,132000,174000
+Continuous improvement manager,16,15,125000,112000,139000
+Customer quality engineer,16,14,98000,82000,124000
+Data engineer lead,16,10,152000,140000,157000
+Data product manager,16,14,155000,122000,181000
+Data systems analyst,16,12,126000,95000,142000
+Dental director,16,7,196000,165000,232000
+Design associate,16,11,74000,67000,78000
+Design staff,16,7,80000,72000,86000
+DevOps lead,16,7,119000,110000,137000
+Development operations engineer,16,10,135000,118000,143000
+"Director, application development",16,15,174000,159000,202000
+Elementary school special education teacher,16,5,65000,51000,68000
+Embedded firmware engineer,16,11,127000,109000,144000
+Engagement lead,16,8,155000,138000,172000
+"Engineer, R&D",16,11,130000,124000,146000
+"Engineer, design",16,8,122000,97000,145000
+"Engineer, development",16,6,127000,119000,137000
+"Engineer, information security",16,9,129000,114000,156000
+"Engineer, mechanical",16,11,126000,103000,145000
+Engineering specialist,16,10,121000,106000,135000
+Gen AI engineer,16,13,96000,94000,112000
+Genai engineer,16,12,124000,113000,161000
+Growth marketing manager,16,12,145000,112000,174000
+Guidewire developer,16,12,117000,111000,136000
+Identity and access management engineer,16,8,87000,86000,143000
+Laboratory manager,16,15,91000,80000,125000
+Mainframe engineer,16,9,96000,89000,105000
+"Manager, business applications",16,14,165000,138000,181000
+"Manager, projects",16,6,141000,134000,158000
+"Manager, technical services",16,8,124000,118000,136000
+Mandarin teacher,16,11,70000,68000,78000
+Manufacturing engineering manager,16,14,132000,117000,147000
+Manufacturing test engineer,16,12,122000,100000,138000
+Middleware administrator,16,14,110000,94000,121000
+NetSuite developer,16,12,112000,109000,130000
+Nocturnist hospitalist,16,10,304000,280000,318000
+Operations data analyst,16,13,77000,67000,95000
+PEGA system architect,16,5,128000,117000,135000
+Plant engineer,16,13,120000,90000,140000
+Process integration engineer,16,9,122000,111000,135000
+Product engineering manager,16,7,132000,111000,163000
+Program engineer,16,12,121000,89000,128000
+Project engineering manager,16,12,148000,132000,167000
+Property accountant,16,12,83000,74000,93000
+Python full stack developer,16,15,114000,105000,132000
+Quality assurance automation engineer,16,13,113000,92000,135000
+Revenue analyst,16,12,102000,86000,122000
+Sales account manager,16,11,140000,114000,185000
+School counselor,16,12,54000,50000,65000
+School psychologist,16,15,77000,73000,84000
+Software design engineer,16,11,120000,105000,139000
+Software developer engineer,16,11,131000,117000,145000
+Software developer lead,16,8,153000,136000,158000
+Software engineer DevOps,16,13,151000,120000,175000
+Software support engineer,16,14,122000,105000,141000
+Structural project engineer,16,11,110000,104000,126000
+Technology engineer,16,7,112000,93000,151000
+Underwriter,16,8,109000,79000,165000
+Vice president engineering,16,14,300000,239000,331000
+ABAP developer,15,11,117000,105000,142000
+AI data engineer,15,13,100000,97000,134000
+AI platform engineer,15,11,188000,131000,212000
+Actuarial assistant,15,9,93000,91000,103000
+Analyst finance,15,13,97000,92000,108000
+Application specialist,15,12,102000,90000,111000
+Application support specialist,15,9,131000,104000,140000
+Assistant professor of psychology,15,14,75000,60000,80000
+Assistant professor of sociology,15,14,73000,61000,87000
+Associate director regulatory affairs,15,12,195000,193000,201000
+Associate director statistical programming,15,12,176000,160000,190000
+Automation specialist,15,12,115000,87000,131000
+BI architect,15,7,144000,139000,154000
+Behavioral health counselor,15,5,75000,55000,96000
+Business development director,15,12,152000,136000,177000
+Case manager,15,10,58000,53000,62000
+Clinical data engineer,15,9,99000,96000,117000
+Cloud systems engineer,15,12,124000,93000,135000
+Controls project engineer,15,9,119000,106000,125000
+Data analytics consultant,15,11,105000,83000,121000
+Data analytics specialist,15,11,87000,73000,100000
+Data product owner,15,11,138000,103000,158000
+"Director, project management",15,13,175000,169000,184000
+ERP consultant,15,9,110000,92000,126000
+Editor,15,9,92000,74000,109000
+Electronic engineer,15,9,111000,83000,128000
+Embryologist,15,11,126000,115000,136000
+Energy market analyst,15,9,129000,108000,136000
+"Engineer, application development",15,7,134000,120000,138000
+"Engineer, product",15,6,139000,101000,166000
+English language arts teacher,15,11,57000,50000,68000
+Financial advisor,15,10,144000,93000,208000
+Full stack AI engineer,15,10,120000,115000,182000
+Growth analyst,15,10,120000,90000,140000
+HR manager,15,12,132000,110000,157000
+High school english teacher,15,13,54000,44000,64000
+High school mathematics teacher,15,13,54000,48000,61000
+IT data engineer,15,8,118000,100000,158000
+IT delivery manager,15,6,166000,144000,205000
+IT infrastructure engineer,15,15,108000,100000,128000
+IT systems administrator,15,15,95000,86000,118000
+Maintenance manager,15,13,140000,113000,145000
+"Manager, QA",15,9,117000,103000,146000
+"Manager, business analytics",15,11,163000,123000,175000
+"Manager, financial planning & analysis",15,13,131000,122000,152000
+"Manager, industrial engineering",15,13,145000,130000,164000
+"Manager, network engineering",15,8,205000,155000,247000
+"Manager, project management",15,12,133000,114000,137000
+Medical oncologist,15,8,565000,499000,611000
+Mlops engineer,15,13,147000,114000,161000
+Network and computer system administrator,15,10,92000,80000,108000
+Network operations engineer,15,12,156000,118000,171000
+Network security analyst,15,8,94000,81000,104000
+Network systems engineer,15,9,118000,106000,127000
+Neurosurgeon,15,9,760000,400000,877000
+Nurse manager,15,8,73000,73000,95000
+Oracle consultant,15,6,97000,93000,100000
+Product data scientist,15,8,185000,128000,228000
+Product line manager,15,13,122000,98000,164000
+Pulmonary critical care physician,15,12,425000,409000,488000
+Quantitative financial analyst,15,8,108000,81000,187000
+Quantitative research associate,15,7,200000,163000,238000
+RN,15,5,79000,76000,90000
+SAP basis consultant,15,14,97000,83000,116000
+Security operations engineer,15,11,150000,140000,161000
+ServiceNow engineer,15,11,127000,113000,137000
+Sitecore developer,15,8,120000,101000,135000
+Statistical programmer analyst,15,6,99000,77000,115000
+Sustainability analyst,15,12,85000,76000,86000
+Systems operations engineer,15,7,124000,120000,142000
+Technical lead manager,15,11,250000,198000,260000
+Technical operations manager,15,10,130000,109000,156000
+Technology project manager,15,12,115000,85000,127000
+Telecom engineer,15,9,115000,111000,132000
+Tooling engineer,15,13,110000,92000,123000
+Water/wastewater engineer,15,10,104000,87000,118000
+Web application programmer,15,10,102000,93000,106000
+Analyst logistics,14,6,92000,69000,99000
+Applications development manager,14,5,156000,146000,177000
+Architecture,14,6,163000,130000,170000
+Asset management associate,14,11,128000,100000,174000
+Assistant principal,14,11,80000,77000,97000
+Assistant professor marketing,14,13,135000,123000,142000
+Assistant professor of english,14,13,69000,61000,77000
+Associate data analyst,14,9,82000,73000,89000
+Associate project scientist,14,5,104000,94000,110000
+Audit supervisor,14,10,107000,93000,120000
+Automation lead,14,6,128000,115000,144000
+Business development,14,6,151000,117000,171000
+Business insights analyst,14,10,105000,83000,116000
+Business intelligence,14,8,119000,107000,145000
+Cardiothoracic surgeon,14,12,725000,675000,750000
+Chaplain,14,7,59000,55000,64000
+Cobol developer,14,8,104000,102000,121000
+Compliance manager,14,9,135000,124000,179000
+Content designer,14,10,169000,122000,180000
+Corporate accountant,14,12,88000,79000,97000
+Delivery lead,14,10,118000,109000,168000
+Demand planning analyst,14,7,91000,78000,143000
+Deployment engineer,14,11,111000,103000,125000
+Design assurance engineer,14,10,109000,103000,130000
+Developer relations engineer,14,10,200000,162000,226000
+"Director, financial planning & analysis",14,13,223000,216000,235000
+Document management specialist,14,6,72000,54000,81000
+Dual language teacher,14,7,64000,46000,88000
+ERP analyst,14,12,109000,94000,139000
+ERP developer,14,12,135000,118000,142000
+Embedded software test engineer,14,9,95000,84000,124000
+"Engineer, electrical",14,7,126000,114000,146000
+English as a second language teacher,14,8,58000,53000,68000
+Enterprise solution architect,14,7,160000,157000,171000
+Finance business partner,14,10,136000,108000,165000
+Financial planning analyst,14,11,80000,75000,95000
+Geotechnical staff engineer,14,10,74000,68000,77000
+Human resources manager,14,8,120000,110000,123000
+IT project lead,14,12,93000,93000,104000
+Instrumentation and controls engineer,14,9,130000,114000,150000
+Investment manager,14,12,170000,150000,188000
+Laboratory technician,14,9,50000,46000,62000
+"Manager, IT engineering",14,6,149000,138000,159000
+"Manager, project engineering",14,8,146000,142000,156000
+Marketing coordinator,14,12,71000,56000,75000
+Materials manager,14,13,130000,118000,135000
+Network automation engineer,14,9,128000,114000,135000
+Nurse,14,6,84000,79000,96000
+Operations director,14,14,127000,102000,173000
+Orthopedic surgeon,14,11,552000,381000,615000
+Physicist,14,10,145000,134000,202000
+Podiatrist,14,7,141000,132000,215000
+Power system engineer,14,7,136000,111000,145000
+Private equity associate,14,10,150000,130000,150000
+Process controls engineer,14,7,117000,104000,139000
+Production coordinator,14,8,75000,64000,91000
+Project management analyst,14,9,89000,83000,100000
+Quality assurance test engineer,14,9,102000,80000,106000
+Regulatory affairs manager,14,13,126000,109000,148000
+Research & development engineer,14,12,103000,93000,125000
+SAP security analyst,14,12,113000,101000,126000
+SAP technical architect,14,10,149000,127000,166000
+SQL server database administrator,14,12,115000,97000,132000
+Sales operations manager,14,11,148000,133000,154000
+Salesforce solution architect,14,13,160000,132000,179000
+Scientist bioinformatics,14,6,157000,144000,171000
+Scientist chemistry,14,7,140000,117000,159000
+Simulation engineer,14,11,140000,116000,162000
+Software engineer test,14,9,143000,119000,154000
+Strategic analyst,14,8,95000,93000,106000
+Systems validation engineer,14,11,122000,99000,143000
+Technical developer,14,9,112000,109000,120000
+Technical sales manager,14,11,156000,142000,168000
+Transmission engineer,14,6,94000,80000,108000
+UI/UX developer,14,11,90000,82000,114000
+Urban planner,14,11,78000,71000,93000
+Vascular surgeon,14,12,460000,355000,573000
+Vp engineering,14,11,265000,202000,320000
+Wastewater engineer,14,5,100000,92000,132000
+Web architect,14,10,132000,106000,179000
+Advanced manufacturing engineer,13,10,120000,105000,130000
+Analyst business,13,5,144000,84000,164000
+Analyst business intelligence,13,11,112000,92000,123000
+Application administrator,13,10,113000,92000,122000
+Architectural drafter,13,12,75000,67000,80000
+Assistant director,13,12,80000,65000,93000
+Assistant professor economics,13,12,100000,93000,128000
+Assistant professor finance,13,12,126000,114000,220000
+Assistant professor of philosophy,13,12,96000,65000,101000
+Assistant professor of physics,13,11,66000,60000,75000
+Assistant professor of political science,13,13,75000,62000,97000
+Assistant specialist,13,7,71000,67000,74000
+Associate private equity,13,9,165000,141000,185000
+Business operations lead,13,12,165000,123000,189000
+Business systems analyst lead,13,9,140000,118000,159000
+CRM developer,13,12,109000,100000,134000
+Chemical process engineer,13,10,100000,83000,114000
+Chief marketing officer,13,10,201000,126000,269000
+Colorectal surgeon,13,11,450000,335000,500000
+Component engineer,13,6,144000,126000,146000
+Computational designer,13,9,93000,89000,109000
+Computer engineer,13,9,99000,78000,103000
+Computer user support specialist,13,8,68000,61000,72000
+Consulting manager,13,9,158000,132000,180000
+Counselor,13,11,66000,62000,85000
+Creative director,13,10,140000,134000,143000
+Data integration developer,13,12,120000,109000,135000
+Data scientist manager,13,10,170000,138000,199000
+Data systems engineer,13,9,128000,120000,136000
+Dft engineer,13,9,174000,161000,209000
+Digital architect,13,5,154000,132000,161000
+Digital verification engineer,13,5,144000,127000,181000
+"Director, professional services",13,6,168000,141000,176000
+ETL tester,13,10,95000,91000,106000
+Electrical project engineer,13,13,102000,90000,124000
+Embedded software developer,13,10,109000,107000,113000
+"Engineer, embedded software",13,8,147000,124000,165000
+"Engineer, product marketing",13,6,186000,139000,210000
+Engineering designer,13,6,80000,78000,99000
+Enterprise data architect,13,9,156000,143000,169000
+Enterprise data engineer,13,7,142000,116000,151000
+Financial risk analyst,13,10,102000,72000,116000
+Foreign language teacher,13,7,55000,52000,69000
+Gastroenterology physician,13,10,474000,380000,600000
+Growth manager,13,9,140000,117000,158000
+Hematologist oncologist,13,11,455000,380000,550000
+IT network engineer,13,9,121000,88000,128000
+IT operations manager,13,5,134000,119000,150000
+IT solutions architect,13,12,161000,125000,167000
+Iam developer,13,9,113000,95000,115000
+Implementation analyst,13,7,114000,95000,136000
+Insights analyst,13,5,128000,120000,144000
+Institutional research analyst,13,11,75000,66000,85000
+Intensivist physician,13,7,447000,361000,447000
+Licensed mental health counselor,13,6,92000,69000,159000
+Linux administrator,13,11,105000,88000,139000
+"Manager, II engineering",13,6,249000,237000,249000
+"Manager, business analysis",13,10,137000,121000,159000
+"Manager, business systems",13,8,186000,141000,206000
+"Manager, electrical engineering",13,11,165000,141000,183000
+"Manager, information security",13,12,187000,170000,205000
+"Manager, product development",13,11,157000,130000,161000
+"Manager, supply chain",13,10,146000,120000,157000
+Manufacturing associate,13,9,76000,74000,84000
+Marketing analytics manager,13,12,144000,116000,152000
+Mechanical engineering,13,5,142000,126000,151000
+Mgr data science,13,5,159000,152000,174000
+Minister,13,6,78000,55000,126000
+Neurology resident,13,5,77000,77000,80000
+Perfusionist,13,9,185000,170000,225000
+Physician endocrinologist,13,9,261000,250000,281000
+Product management engineer,13,8,141000,125000,179000
+Product manager lead,13,6,308000,200000,355000
+Product manager tech,13,5,197000,186000,213000
+Project manager development,13,5,154000,116000,160000
+QA architect,13,8,127000,90000,138000
+QA consultant,13,9,102000,100000,105000
+Quality automation engineer,13,11,110000,95000,113000
+Quality control specialist,13,13,75000,70000,87000
+Quality systems engineer,13,10,100000,78000,130000
+Quant developer,13,6,165000,145000,200000
+Reporting analyst,13,12,82000,76000,94000
+Research & development scientist,13,5,95000,86000,117000
+Revenue operations analyst,13,10,79000,72000,106000
+SAP fico analyst,13,9,115000,89000,132000
+SQL BI developer,13,10,115000,111000,119000
+SQL server developer,13,9,110000,103000,120000
+Salesforce DevOps engineer,13,12,120000,113000,145000
+Scientist R&D,13,8,113000,103000,130000
+Secondary math teacher,13,10,61000,50000,70000
+Secondary science teacher,13,11,57000,55000,65000
+Server engineer,13,10,117000,96000,158000
+ServiceNow architect,13,10,129000,111000,141000
+Signal integrity engineer,13,6,149000,134000,186000
+Software developer/guidewire developer,13,5,114000,109000,115000
+Software engineer AI platform,13,8,188000,170000,256000
+Software engineer Salesforce,13,9,179000,160000,187000
+Software engineer frontend,13,9,190000,165000,230000
+Software engineer mobile,13,12,221000,190000,243000
+Software engineer product,13,8,195000,170000,220000
+Software engineer team lead,13,11,160000,138000,210000
+Software verification engineer,13,11,127000,95000,136000
+Solutions developer,13,7,111000,91000,128000
+Statistical assistant,13,9,67000,63000,72000
+Structural design engineer,13,9,86000,82000,103000
+Substation engineer,13,6,100000,91000,125000
+Surgeon,13,8,453000,381000,475000
+Systems application engineer,13,12,98000,84000,127000
+Technical services engineer,13,7,125000,112000,160000
+Technical team lead,13,6,133000,125000,154000
+Vice president data engineer,13,6,156000,155000,163000
+Vice president data scientist,13,5,161000,157000,165000
+Wireless network engineer,13,10,116000,105000,126000
+AI agent engineer,12,5,175000,150000,190000
+AI infrastructure engineer,12,9,222000,184000,245000
+AI solutions engineer,12,11,128000,116000,147000
+AI specialist,12,9,100000,73000,116000
+Analyst business systems,12,9,110000,106000,136000
+Analyst/developer,12,9,99000,95000,118000
+Application database administrator,12,8,105000,95000,139000
+Application developer Java,12,6,123000,115000,140000
+Applied research engineer,12,5,137000,102000,174000
+Architect IT,12,5,164000,146000,172000
+Asset manager,12,11,110000,86000,150000
+Assistant athletic trainer,12,11,53000,48000,56000
+Assistant professor mathematics,12,12,86000,70000,114000
+Assistant professor of business analytics,12,9,123000,115000,128000
+Assistant professor of history,12,12,68000,64000,83000
+Assistant professor of music,12,11,66000,58000,79000
+Associate finance,12,8,93000,83000,108000
+Associate manager data engineering,12,5,128000,117000,132000
+Associate quality control,12,5,100000,99000,104000
+Associate research professor,12,9,113000,97000,143000
+Attending psychiatrist,12,5,268000,250000,278000
+Audiologist,12,12,103000,82000,123000
+Automation software engineer,12,7,98000,87000,116000
+Battery engineer,12,10,139000,117000,156000
+Behavioral health clinician,12,7,69000,61000,80000
+Biology teacher,12,7,56000,54000,62000
+Bridge designer,12,8,81000,79000,93000
+Build and release engineer,12,8,118000,100000,135000
+Business development associate,12,11,88000,79000,118000
+Business intelligence architect,12,12,134000,123000,169000
+Business operations,12,7,166000,130000,198000
+Business strategy analyst,12,8,112000,99000,127000
+Capital markets analyst,12,10,104000,99000,115000
+Chief engineer,12,10,132000,120000,155000
+Chinese immersion teacher,12,6,57000,52000,72000
+Client partner,12,11,178000,151000,200000
+Cloud solution architect,12,10,155000,122000,171000
+Construction coordinator,12,8,98000,91000,105000
+Consultant data science,12,5,209000,139000,231000
+Continuous improvement specialist,12,10,87000,71000,100000
+Creative strategist,12,10,98000,73000,194000
+Data analytics developer,12,12,103000,84000,123000
+Data center engineer,12,8,105000,87000,154000
+Data engineering lead,12,9,150000,137000,182000
+Data warehouse engineer,12,10,115000,99000,130000
+Delivery director,12,10,173000,139000,214000
+Desktop engineer,12,7,67000,53000,97000
+DevOps automation engineer,12,7,116000,88000,136000
+Development lead,12,11,148000,140000,150000
+"Director, AI engineering",12,11,220000,205000,253000
+"Director, delivery",12,8,187000,149000,215000
+"Director, software development engineering",12,9,243000,226000,277000
+"Director, technical services",12,9,178000,170000,199000
+Dual language elementary teacher,12,6,66000,60000,76000
+EHR application analyst,12,6,71000,71000,79000
+"Engineer, i software",12,6,145000,124000,155000
+Equity analyst,12,8,156000,127000,181000
+Equity research associate,12,7,168000,141000,179000
+Founding AI engineer,12,10,155000,135000,167000
+Founding designer,12,10,162000,122000,200000
+Geophysicist,12,9,127000,108000,145000
+Hardware test engineer,12,9,140000,115000,155000
+Healthcare analyst,12,8,83000,73000,91000
+Human factors engineer,12,9,133000,110000,160000
+Human resources analyst,12,6,59000,58000,90000
+IT administrator,12,12,98000,76000,129000
+IT testing engineer,12,6,107000,99000,112000
+Immigration attorney,12,12,108000,92000,118000
+Industrial design engineer,12,5,104000,78000,110000
+Industrial engineering manager,12,10,153000,138000,161000
+Infection preventionist,12,9,88000,83000,96000
+Inventory control analyst,12,8,79000,75000,80000
+Java backend engineer,12,8,107000,94000,134000
+Logistic analyst,12,11,68000,57000,90000
+Machine learning software engineer,12,8,157000,123000,190000
+"Manager, delivery",12,5,148000,121000,160000
+"Manager, fp&a",12,12,156000,133000,178000
+"Manager, product design",12,8,221000,182000,246000
+"Manager, product marketing",12,9,177000,152000,200000
+"Manager, solutions engineering",12,9,130000,121000,158000
+"Manager, tax",12,12,145000,132000,170000
+"Manager, test engineering",12,8,168000,146000,183000
+Market research specialist,12,9,73000,67000,89000
+Medical and health services manager,12,10,102000,85000,104000
+Microsoft Dynamics CRM developer,12,10,136000,104000,141000
+Mobile software engineer,12,7,164000,160000,184000
+Nephrology physician,12,8,242000,224000,308000
+Network infrastructure engineer,12,5,118000,114000,171000
+Network specialist,12,8,124000,85000,137000
+Npi engineer,12,9,110000,99000,125000
+Pediatric neurologist,12,11,264000,232000,276000
+Performance analyst,12,11,103000,92000,126000
+Physician gastroenterologist,12,8,563000,468000,575000
+Plant controller,12,10,153000,125000,166000
+Post doctoral researcher,12,11,67000,62000,72000
+Practice manager,12,8,158000,86000,188000
+Preschool teacher,12,9,53000,47000,62000
+Product test engineer,12,5,109000,101000,120000
+Professional services engineer,12,8,127000,97000,133000
+Program officer,12,8,182000,139000,231000
+Program specialist,12,10,91000,75000,116000
+QA automation architect,12,10,125000,109000,135000
+QA automation test engineer,12,8,103000,91000,129000
+Quantitative software engineer,12,5,229000,197000,264000
+Regulatory compliance specialist,12,11,84000,69000,93000
+Risk management analyst,12,12,96000,84000,107000
+Rpa engineer,12,11,129000,112000,143000
+SAP software engineer,12,8,126000,113000,138000
+Safety engineer,12,10,115000,99000,166000
+Salesforce programmer,12,10,86000,77000,103000
+Scientific associate,12,6,94000,93000,118000
+Software engineer SRE,12,6,151000,121000,162000
+Software project manager,12,9,140000,134000,151000
+Software solutions architect,12,10,137000,129000,149000
+Software test analyst,12,9,97000,91000,111000
+Sourcing manager,12,8,124000,118000,164000
+Special education teacher elementary,12,9,60000,54000,65000
+Stem teacher,12,6,64000,48000,90000
+Supervisor,12,6,108000,93000,153000
+Supply chain operations analyst,12,9,80000,70000,100000
+Supply chain program manager,12,7,162000,149000,170000
+Technical business systems analyst,12,10,108000,93000,125000
+Technical training specialist,12,6,111000,102000,130000
+Trading analyst,12,9,125000,115000,141000
+Training specialist,12,5,69000,51000,75000
+UI/UX engineer,12,11,115000,91000,134000
+Web applications developer,12,9,99000,79000,125000
+Workday hcm consultant,12,6,114000,110000,114000
+Workday integration developer,12,10,129000,110000,132000
+AI data scientist,11,8,110000,109000,116000
+Analyst credit risk,11,7,105000,79000,125000
+Applied AI scientist,11,8,136000,118000,206000
+Assistant professor accounting,11,10,135000,112000,165000
+Assistant professor of communication,11,11,68000,63000,71000
+Assistant professor of statistics,11,10,85000,74000,87000
+Associate AI engineer,11,8,149000,110000,185000
+Associate electrical engineer,11,8,110000,91000,140000
+Associate general counsel,11,9,240000,228000,305000
+Automotive engineer,11,9,98000,80000,110000
+Azure architect,11,9,118000,114000,130000
+Azure engineer,11,8,100000,87000,120000
+Biological technician,11,9,63000,55000,65000
+Business analyst operations,11,5,112000,101000,135000
+Business planning manager,11,5,134000,114000,149000
+C plus plus developer,11,8,110000,100000,115000
+Chief technical officer,11,8,146000,101000,194000
+Civil designer,11,5,90000,87000,92000
+Clinical SAS programmer,11,8,114000,85000,123000
+Clinical operations manager,11,5,112000,96000,125000
+Clinical research specialist,11,6,79000,70000,101000
+Cloud application developer,11,8,108000,106000,120000
+Cloud consultant,11,7,99000,85000,113000
+Commercial counsel,11,8,199000,175000,223000
+Compensation analyst,11,10,92000,82000,93000
+Compliance engineer,11,10,118000,85000,124000
+Creative technologist,11,5,110000,110000,110000
+Credit risk manager,11,9,156000,123000,162000
+Data informatics analyst,11,6,119000,98000,126000
+Data integration architect,11,5,135000,131000,145000
+Data scientist specialist,11,5,157000,143000,164000
+DevOps software engineer,11,5,115000,112000,119000
+Development associate,11,10,105000,76000,131000
+"Director, data & analytics",11,9,168000,158000,172000
+"Director, data scientist",11,6,217000,203000,248000
+"Director, product engineering",11,8,198000,170000,304000
+"Director, solution architecture",11,7,187000,155000,225000
+ETL Informatica developer,11,10,117000,113000,118000
+ETL engineer,11,10,114000,96000,122000
+Elementary spanish immersion teacher,11,8,55000,53000,65000
+Emergency veterinarian,11,5,168000,132000,182000
+"Engineer, AI",11,7,165000,128000,184000
+Engineering associate,11,8,79000,73000,99000
+Enterprise application developer,11,7,102000,92000,102000
+Environmental specialist,11,9,75000,70000,90000
+Field sales engineer,11,6,153000,109000,190000
+Financial planning & analysis manager,11,11,140000,129000,161000
+Financial reporting analyst,11,9,92000,72000,104000
+Founding product manager,11,9,186000,164000,220000
+Fp&a manager,11,10,150000,117000,163000
+Full stack application developer,11,9,112000,104000,116000
+GIS developer,11,8,106000,70000,124000
+HR analyst,11,9,80000,76000,92000
+Health educator,11,8,67000,62000,74000
+Implementation manager,11,8,137000,117000,153000
+Incident manager,11,8,143000,133000,151000
+Information security specialist,11,10,120000,114000,135000
+Infrastructure security engineer,11,9,156000,126000,208000
+Inspector,11,8,98000,87000,119000
+Integrations engineer,11,9,150000,103000,181000
+Intensivist,11,8,450000,381000,468000
+Investment director,11,7,228000,207000,275000
+Management accountant,11,10,78000,75000,94000
+"Manager, DevOps",11,5,161000,126000,174000
+"Manager, architecture",11,7,185000,152000,213000
+"Manager, business analyst",11,11,117000,106000,133000
+"Manager, continuous improvement",11,7,125000,111000,139000
+"Manager, quality",11,9,167000,144000,196000
+Manufacturing chemist,11,6,81000,74000,97000
+Marketing analytics specialist,11,8,88000,71000,115000
+Mechanical systems engineer,11,7,79000,71000,91000
+Montessori teacher,11,9,58000,58000,68000
+MuleSoft architect,11,8,133000,120000,206000
+Neuro hospitalist,11,8,377000,343000,396000
+PEGA lead system architect,11,8,135000,125000,161000
+Pediatric endocrinologist,11,9,219000,189000,247000
+Physician infectious disease,11,9,239000,210000,255000
+Planning engineer,11,8,162000,93000,178000
+Pre construction manager,11,8,135000,105000,145000
+Process engineering manager,11,10,129000,115000,163000
+Process improvement engineer,11,9,103000,79000,110000
+Procurement engineer,11,8,125000,97000,147000
+Product development manager,11,8,105000,102000,114000
+Product management director,11,5,274000,224000,283000
+Professional engineer,11,7,111000,102000,121000
+Project manager engineering,11,5,117000,101000,124000
+Quality analyst engineer,11,9,85000,80000,97000
+Quality control,11,5,105000,98000,120000
+Quality engineering,11,8,129000,117000,140000
+Quant analyst,11,5,139000,121000,196000
+Quantitative trading analyst,11,6,105000,98000,137000
+R&D chemist,11,10,95000,71000,118000
+React js developer,11,10,113000,101000,124000
+Research project manager,11,8,80000,78000,86000
+SAP mm consultant,11,10,106000,103000,107000
+Scientist analytical development,11,10,142000,120000,150000
+Social studies teacher,11,6,59000,54000,69000
+Software engineer associate,11,9,101000,87000,113000
+Software engineer tech lead,11,8,249000,173000,293000
+Software security engineer,11,7,142000,117000,199000
+Strategic sourcing specialist,11,10,86000,75000,110000
+Strategy & operations lead,11,6,216000,185000,244000
+Technical delivery lead,11,8,145000,136000,155000
+Technical support manager,11,9,138000,124000,152000
+Tibco developer,11,7,113000,109000,115000
+Transplant surgeon,11,9,407000,295000,431000
+User researcher,11,10,141000,123000,180000
+Validation lead,11,9,115000,100000,158000
+.NET architect,10,9,117000,104000,147000
+.NET software developer,10,8,113000,105000,114000
+AI systems engineer,10,8,193000,118000,243000
+ASIC design verification engineer,10,7,191000,182000,200000
+Abinitio developer,10,7,115000,106000,119000
+Analyst business analytics,10,5,98000,88000,114000
+Analyst financial planning & analysis,10,9,100000,88000,119000
+Application engineering manager,10,6,156000,147000,160000
+Architectural engineer,10,5,81000,54000,125000
+Asset management analyst,10,9,98000,87000,100000
+Associate accountant,10,10,82000,77000,88000
+Associate developer,10,8,85000,79000,88000
+Associate software developer,10,8,101000,78000,118000
+Automation & controls engineer,10,6,115000,104000,144000
+Bilingual elementary school teacher,10,5,67000,59000,76000
+Blockchain engineer,10,6,150000,122000,200000
+Business analyst consultant,10,5,111000,106000,118000
+Business analytics analyst,10,5,105000,92000,121000
+Business intelligence data analyst,10,8,114000,96000,120000
+Business systems manager,10,9,150000,127000,170000
+CFD engineer,10,9,115000,111000,150000
+Character artist,10,5,113000,85000,134000
+Cloud/devops engineer,10,7,115000,106000,126000
+Configuration analyst,10,7,118000,101000,133000
+Critical care intensivist,10,7,440000,387000,453000
+Cyberark engineer,10,5,108000,74000,112000
+Data & AI engineer,10,8,154000,112000,170000
+Data analytics analyst,10,6,127000,100000,149000
+Data science lead,10,9,140000,124000,170000
+Department manager,10,6,122000,111000,138000
+"Director, corporate strategy",10,9,242000,220000,250000
+"Director, rehabilitation",10,9,141000,105000,153000
+"Director, strategic finance",10,8,211000,196000,230000
+Distribution engineer,10,5,98000,92000,120000
+ERP systems analyst,10,8,119000,110000,139000
+Electrical engineering manager,10,5,181000,140000,189000
+Electrical systems engineer,10,8,142000,126000,159000
+"Engineer, platform",10,7,137000,122000,163000
+"Engineer, quality engineering",10,6,120000,105000,150000
+Field test engineer,10,5,93000,84000,117000
+Financial operations analyst,10,7,94000,74000,107000
+Founding product designer,10,10,145000,122000,169000
+Frontend web developer,10,6,93000,88000,102000
+Fund accountant,10,6,120000,90000,138000
+GIS specialist,10,5,73000,72000,73000
+General cardiologist,10,10,555000,513000,573000
+Geomechanical engineer,10,5,107000,104000,124000
+Guidewire business analyst,10,7,98000,93000,111000
+IT quality analyst,10,5,79000,79000,107000
+IT technical project manager,10,7,104000,89000,114000
+Java software developer,10,9,108000,100000,123000
+Laboratory supervisor,10,8,91000,89000,95000
+"Manager, applications",10,10,152000,141000,176000
+"Manager, client services",10,6,116000,110000,126000
+"Manager, data integration",10,8,165000,147000,198000
+"Manager, financial planning and analysis",10,9,116000,107000,127000
+"Manager, machine learning engineering",10,8,207000,172000,242000
+"Manager, manufacturing engineering",10,6,167000,146000,187000
+"Manager, platform engineering",10,9,186000,175000,196000
+"Manager, procurement",10,8,126000,118000,147000
+"Manager, strategic sourcing",10,7,131000,125000,148000
+"Manager, technical delivery",10,5,142000,134000,171000
+"Manager, technical support",10,8,144000,139000,149000
+Mechanical engineering manager,10,8,149000,143000,170000
+Medical physics resident,10,6,72000,71000,78000
+Metrology engineer,10,7,157000,104000,167000
+Middle school english teacher,10,8,63000,46000,69000
+Mobility engineer,10,6,120000,117000,122000
+Network analyst,10,9,100000,75000,117000
+Network systems administrator,10,9,101000,97000,106000
+Physician family practice,10,5,246000,214000,260000
+Power apps developer,10,9,108000,98000,112000
+Program management analyst,10,8,99000,81000,109000
+Project engineer mechanical,10,7,107000,94000,120000
+Project executive,10,9,182000,128000,199000
+Psychometrician,10,7,111000,108000,116000
+QA associate,10,7,76000,65000,84000
+QA automation,10,9,88000,84000,91000
+Qc microbiologist,10,6,78000,70000,81000
+Quality assurance chemist,10,6,81000,65000,89000
+Quality data analyst,10,10,91000,84000,99000
+RF design engineer,10,6,114000,99000,130000
+Radio frequency engineer,10,9,110000,101000,150000
+Regulatory specialist,10,10,81000,72000,114000
+Reservoir engineer,10,9,141000,135000,191000
+SAP systems analyst,10,8,102000,90000,116000
+Sales representative,10,6,140000,118000,161000
+Salesforce analyst,10,9,126000,104000,166000
+Software DevOps engineer,10,8,122000,86000,147000
+Software QA automation engineer,10,8,97000,84000,110000
+Software developer/software engineer,10,5,129000,115000,134000
+Software systems analyst,10,6,107000,92000,111000
+Software testing engineer,10,7,103000,90000,106000
+Solar engineer,10,6,115000,82000,130000
+Sourcing analyst,10,9,73000,70000,107000
+Statistical data analyst,10,6,79000,70000,101000
+Systems engineering manager,10,5,147000,144000,176000
+Teaching associate professor,10,8,76000,71000,88000
+Technical support analyst,10,8,82000,70000,102000
+Vehicle systems engineer,10,6,117000,99000,153000
+Vice president investment banking,10,6,275000,261000,275000
